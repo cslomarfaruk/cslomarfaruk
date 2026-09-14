@@ -1,0 +1,45 @@
+/* Performance Optimization CSS - Modern & Non-breaking */
+
+/* Font loading optimization - prevent layout shift */
+@supports (font-feature-settings: normal) {
+  html {
+    font-feature-settings: "kern", "liga", "clig", "calt";
+  }
+}
+
+/* Base smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Image containment without clipping aspect ratio */
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  vertical-align: middle;
+}
+
+/* Optimized text rendering */
+body {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* GPU acceleration helper for animated floating elements */
+.gpu-accelerated {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
