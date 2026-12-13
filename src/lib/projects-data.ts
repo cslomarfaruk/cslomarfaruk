@@ -79,7 +79,7 @@ export const PROJECTS: Project[] = [
     slug: 'impex-eco-tech',
     title: 'Impex Eco Tech',
     niche: 'Company Website and Product Catalog',
-    impact: 'Live bilingual catalog across 8 sectors, with custom ERP software in development.',
+    impact: 'Live company website. Products in English and Bangla across 8 sectors.',
     period: 'Live',
     description:
       'Company website for Impex Eco Tech. Product catalog in English and Bangla across 8 sectors. Customers can see products and ask for a quote.',
