@@ -90,6 +90,30 @@ export const PROJECTS: Project[] = [
     videoUrl: ''
   },
   {
+    slug: 'impex-eco-tech',
+    title: 'Impex Eco Tech',
+    niche: 'Corporate Catalog & ERP',
+    impact: 'Live bilingual product catalog across 8 industrial sectors, with custom ERP software in active development.',
+    period: 'Live & Ongoing ERP',
+    description: 'The official web platform for Impex Eco Tech Limited, featuring an English/Bengali product catalog across 8 industrial sectors, multi-image product pages, WhatsApp & quote inquiries, and ongoing custom ERP software for business operations.',
+    role: 'Designed and built the live main website (www.impexecotech.com) and currently developing custom ERP software to manage company operations, inventory, and workflows.',
+    features_detailed: [
+      { category: 'Public Storefront & Catalog', items: ['Bilingual EN / বাংলা Interface', '8 Industrial Sector Categories', 'Multi-Image Product Pages', 'WhatsApp & Quote Request Flows'] },
+      { category: 'Ongoing ERP System', items: ['Internal Operations & Inventory', 'Order & Client Workflow Tracking', 'Role-Based Staff Access', 'Deployed on Linux VPS'] }
+    ],
+    full_stack_details: ['Next.js (App Router)', 'TypeScript & Tailwind CSS', 'Bilingual EN / BN', 'Custom ERP Modules', 'Linux VPS Hosting'],
+    features: ['Bilingual EN / BN', '8-Sector Catalog', 'Quote & WhatsApp Lead Flow', 'Ongoing Custom ERP'],
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'ERP', 'Linux VPS'],
+    links: { live: 'https://www.impexecotech.com', github: '#' },
+    image: '/impexecotech.com/hero_section.png',
+    gallery: [
+      { url: '/impexecotech.com/hero_section.png', description: 'Main hero section for Impex Eco Tech Limited with bilingual EN/বাংলা switcher and quick links to all 8 industrial sectors.' },
+      { url: '/impexecotech.com/product_category.png', description: 'Structured product categories across water purification, industrial adhesives, carbon, crop nutrition, energy, and coatings.' },
+      { url: '/impexecotech.com/product_page.png', description: 'Product detail view with image gallery, key features, applications, and direct WhatsApp and quote request buttons.' }
+    ],
+    videoUrl: ''
+  },
+  {
     slug: 'hive-social-media',
     title: 'Hive Social Media',
     niche: 'Real-Time Social App',

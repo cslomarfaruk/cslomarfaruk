@@ -27,8 +27,8 @@
     "s3_title": "Admin Panels & Payments",
     "s3_desc": "Custom dashboards with user roles, PDF/Excel exports, and payment gateway integrations.",
     "s3_impact": "Simple data control",
-    "s4_title": "Deployment & Automation",
-    "s4_desc": "Cloud hosting, Docker setup, Cloudflare security, and scripts that automate manual work.",
+    "s4_title": "VPS, Hosting & Automation",
+    "s4_desc": "2+ years managing Linux VPS servers (Hostinger KVM, DigitalOcean), Docker, Vercel, Cloudflare security, and workflow automation.",
     "s4_impact": "Reliable hosting setup"
   },
   "mentorship": {
