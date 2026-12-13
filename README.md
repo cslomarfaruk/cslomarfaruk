@@ -9,7 +9,8 @@ I have 3+ years of experience. I work solo on most projects. I do the frontend, 
 ## My work
 
 - **SEC Admission Portal.** Admission system for Sylhet Engineering College. Students can apply, pay, download admit cards and check seat plans. Next.js, MySQL, Docker. [Live](https://admission.sec.ac.bd) | [Case study](https://github.com/cslomarfaruk/sec-admission)
-- **Impex Eco Tech.** Company website in English and Bangla. It has products from 8 sectors. I am also building their management system. Next.js, TypeScript. [Live](https://www.impexecotech.com) | [Case study](https://github.com/cslomarfaruk/impex-ecotech-case-study)
+- **Impex Eco Tech Management System.** Big system to run the company. Purchasing, inventory, manufacturing, sales, accounting, employees and payroll. It has 9 roles with access control by module. Admin can edit permissions, see audit logs and approve high value orders. Next.js, TypeScript, Docker. [Demo](https://ecotechmanagement-gamma.vercel.app) user: admin, password: admin123 | [Case study](https://github.com/cslomarfaruk/impex-ecotech-case-study)
+- **Impex Eco Tech.** Company website in English and Bangla. It has products from 8 sectors. Next.js, TypeScript. [Live](https://www.impexecotech.com) | [Case study](https://github.com/cslomarfaruk/impex-ecotech-case-study)
 - **Greenway Academy.** I am building a new website for this academy. Their current site is still live. Next.js, TypeScript. [Live](https://greenway-academy.com) | [Case study](https://github.com/cslomarfaruk/greenway-academy-case-study)
 - **DNA Health.** Hospital pharmacy cold chain dispatch. Orders and delivery tracking. React, TypeScript, PostgreSQL, Docker. [Code](https://github.com/cslomarfaruk/dna-health-coldchain)
 - **ManageMed.** Clinic directory and healthcare site for Bangladesh. Next.js, TypeScript. [Code](https://github.com/cslomarfaruk/medicare-bd)
