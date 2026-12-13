@@ -111,7 +111,7 @@ function ProjectDetailedCard({
             </p>
 
             <div className="flex flex-wrap gap-1.5 mb-6">
-              {project.tags.map((tag) => (
+              {project.tags.slice(0, 4).map((tag) => (
                 <span key={tag} className="pill-badge-neutral">
                   {tag}
                 </span>

@@ -1,16 +1,7 @@
 'use client';
 
 import { motion } from 'motion/react';
-import {
-  Globe2,
-  GraduationCap,
-  LayoutDashboard,
-  Cpu,
-  ShieldCheck,
-  Clock,
-  CheckCircle2,
-  ArrowRight,
-} from 'lucide-react';
+import { Globe2, GraduationCap, LayoutDashboard, Cpu, ArrowRight } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import { useLanguage } from '@/lib/i18n';
 
@@ -22,43 +13,21 @@ export default function Services() {
       title: t.services.s1_title,
       description: t.services.s1_desc,
       icon: Globe2,
-      impact: t.services.s1_impact,
     },
     {
       title: t.services.s2_title,
       description: t.services.s2_desc,
       icon: GraduationCap,
-      impact: t.services.s2_impact,
     },
     {
       title: t.services.s3_title,
       description: t.services.s3_desc,
       icon: LayoutDashboard,
-      impact: t.services.s3_impact,
     },
     {
       title: t.services.s4_title,
       description: t.services.s4_desc,
       icon: Cpu,
-      impact: t.services.s4_impact,
-    },
-  ];
-
-  const TRUST_SIGNALS = [
-    {
-      icon: ShieldCheck,
-      title: language === 'bn' ? 'শুরু থেকেই নিরাপদ' : 'Secure by default',
-      desc: language === 'bn' ? 'সঠিক ভ্যালিডেশন ও এনক্রিপ্টেড API' : 'Proper validation, rate limits, and clean auth',
-    },
-    {
-      icon: Clock,
-      title: language === 'bn' ? 'স্পষ্ট সময়সীমা' : 'Clear timelines',
-      desc: language === 'bn' ? 'নিয়মিত প্রিভিউ ও সময়মতো ডেলিভারি' : 'Regular previews and on-time delivery',
-    },
-    {
-      icon: CheckCircle2,
-      title: language === 'bn' ? 'বাস্তব প্রজেক্টে পরীক্ষিত' : 'Tested in production',
-      desc: language === 'bn' ? 'লাইভ সার্ভার ও আসল ট্রাফিকে প্রমাণিত' : 'Proven on live apps and cloud hosting',
     },
   ];
 
@@ -94,7 +63,7 @@ export default function Services() {
         </a>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-10">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
         {SERVICES.map((service, index) => {
           const Icon = service.icon;
           return (
@@ -104,45 +73,18 @@ export default function Services() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.05, duration: 0.35 }}
-              className="editorial-card p-6 flex flex-col justify-between"
+              className="editorial-card p-6"
             >
-              <div>
-                <Icon className="w-5 h-5 text-accent mb-4" />
-                <h3 className="text-lg font-semibold text-text-primary tracking-tight mb-2">
-                  {service.title}
-                </h3>
-                <p className="text-text-secondary text-sm leading-relaxed mb-5">
-                  {service.description}
-                </p>
-              </div>
-
-              <div className="pt-4 border-t border-border text-xs font-mono text-text-muted">
-                {service.impact}
-              </div>
+              <Icon className="w-5 h-5 text-accent mb-4" />
+              <h3 className="text-lg font-semibold text-text-primary tracking-tight mb-2">
+                {service.title}
+              </h3>
+              <p className="text-text-secondary text-sm leading-relaxed">
+                {service.description}
+              </p>
             </motion.div>
           );
         })}
-      </div>
-
-      <div className="rounded-xl border border-border bg-surface-subtle/60 p-6">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {TRUST_SIGNALS.map((signal) => {
-            const SignalIcon = signal.icon;
-            return (
-              <div key={signal.title} className="flex items-start gap-3">
-                <SignalIcon className="w-4 h-4 text-accent shrink-0 mt-0.5" />
-                <div>
-                  <h4 className="text-sm font-medium text-text-primary mb-0.5">
-                    {signal.title}
-                  </h4>
-                  <p className="text-xs text-text-muted leading-relaxed">
-                    {signal.desc}
-                  </p>
-                </div>
-              </div>
-            );
-          })}
-        </div>
       </div>
     </section>
   );
