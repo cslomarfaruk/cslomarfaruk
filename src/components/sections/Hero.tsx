@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { memo } from 'react';
 import { motion } from 'motion/react';
-import { ArrowRight, Terminal, Sparkles, FileText, ArrowUpRight } from 'lucide-react';
+import { ArrowRight, FileText } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import photo from '../../dp-new.jpg';
 import { useLanguage } from '@/lib/i18n';
@@ -16,88 +16,71 @@ export default function Hero() {
     <section
       id="hero"
       aria-label="Hero Section"
-      className="relative pt-24 pb-16 sm:pt-32 sm:pb-20 md:pt-36 md:pb-28 px-4 sm:px-6 max-w-6xl mx-auto overflow-hidden"
+      className="pt-28 pb-16 sm:pt-36 sm:pb-24 px-4 sm:px-6 max-w-5xl mx-auto"
     >
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-        {/* ── LEFT COLUMN: EDITORIAL CONTENT ── */}
-        <div className="lg:col-span-7 flex flex-col items-start w-full order-1">
-          {/* Status Pill Badge */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+        <div className="lg:col-span-7 flex flex-col items-start">
           <motion.div
-            initial={{ opacity: 0, y: -10 }}
+            initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4 }}
-            className="mb-6 sm:mb-8"
+            transition={{ duration: 0.35 }}
+            className="inline-flex items-center gap-2 text-xs font-mono text-text-muted mb-5"
           >
-            <div className="pill-badge shadow-soft-sm">
-              <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-accent" />
-              </span>
-              <span>{t.hero.status || 'Available for Projects'}</span>
-            </div>
+            <span className="size-2 rounded-full bg-emerald-500" />
+            <span>{t.hero.status}</span>
           </motion.div>
 
-          {/* Headline */}
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
+          <motion.h1
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
-            className="mb-5 sm:mb-6"
+            transition={{ duration: 0.4, delay: 0.05 }}
+            className={cn(
+              'text-3xl sm:text-5xl font-bold tracking-tight text-text-primary leading-[1.15] mb-5',
+              language === 'bn' && 'leading-[1.3]'
+            )}
           >
-            <h1
-              className={cn(
-                'text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-text-primary leading-[1.15]',
-                language === 'bn' ? 'leading-[1.3] font-bold' : ''
-              )}
-            >
-              <span>{t.hero.headline_pt1} </span>
-              <span className="text-accent inline-block">{t.hero.headline_pt2}</span>
-            </h1>
-          </motion.div>
+            {t.hero.headline_pt1}{' '}
+            <span className="text-accent">{t.hero.headline_pt2}</span>
+          </motion.h1>
 
-          {/* Subheadline */}
           <motion.p
-            initial={{ opacity: 0, y: 15 }}
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="text-base sm:text-lg text-text-secondary max-w-xl leading-relaxed font-normal mb-8 sm:mb-10"
+            transition={{ duration: 0.4, delay: 0.1 }}
+            className="text-base sm:text-lg text-text-secondary max-w-xl leading-relaxed mb-8"
           >
             {t.hero.subheadline}
           </motion.p>
 
-          {/* CTAs */}
           <motion.div
-            initial={{ opacity: 0, y: 15 }}
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.4, delay: 0.3 }}
-            className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 w-full sm:w-auto mb-10 sm:mb-12"
+            transition={{ duration: 0.35, delay: 0.15 }}
+            className="flex flex-wrap items-center gap-3 mb-12"
           >
-            <Link href="#contact" className="btn-primary w-full sm:w-auto">
+            <Link href="#contact" className="btn-primary">
               <span>{t.hero.cta_discuss}</span>
-              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
+              <ArrowRight className="w-4 h-4" />
             </Link>
-            <Link href="#projects" className="btn-secondary w-full sm:w-auto">
-              <Terminal className="w-4 h-4 text-accent" />
+            <Link href="#projects" className="btn-secondary">
               <span>{t.hero.cta_portfolio}</span>
             </Link>
             <a
               href="/omar-faruk-cv.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-secondary w-full sm:w-auto inline-flex items-center justify-center gap-2 group"
+              className="btn-secondary"
             >
-              <FileText className="w-4 h-4 text-accent transition-transform group-hover:scale-110" />
-              <span>{t.hero.cta_cv || (language === 'bn' ? 'সিভি দেখুন' : 'Resume / CV')}</span>
-              <ArrowUpRight className="w-3.5 h-3.5 text-text-muted transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              <FileText className="w-4 h-4 text-text-muted" />
+              <span>{t.hero.cta_cv}</span>
             </a>
           </motion.div>
 
-          {/* Key Metrics / Stats Strip */}
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            transition={{ duration: 0.5, delay: 0.4 }}
-            className="w-full pt-6 border-t border-border grid grid-cols-3 gap-3 sm:gap-6"
+            transition={{ duration: 0.4, delay: 0.2 }}
+            className="w-full pt-6 border-t border-border grid grid-cols-3 gap-4 sm:gap-8"
           >
             <HeroStat value={t.hero.metric_projects} label={t.hero.metric_projects_label} />
             <HeroStat value={t.hero.metric_experience} label={t.hero.metric_experience_label} />
@@ -105,44 +88,21 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* ── RIGHT COLUMN: PORTRAIT IMAGE ── */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.96 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.5, delay: 0.2 }}
-          className="lg:col-span-5 relative w-full order-2 flex justify-center lg:justify-end"
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.45, delay: 0.15 }}
+          className="lg:col-span-5 flex justify-center lg:justify-end"
         >
-          <div className="relative w-full max-w-[280px] sm:max-w-[340px] lg:max-w-[380px] aspect-[4/5] group">
-            {/* Soft Ambient Glow */}
-            <div className="absolute -inset-1.5 bg-gradient-to-tr from-accent/20 to-accent/5 rounded-3xl blur-lg opacity-70 group-hover:opacity-100 transition duration-500" />
-
-            {/* Profile Image Container */}
-            <div className="relative w-full h-full rounded-2xl sm:rounded-3xl overflow-hidden border border-border bg-surface-subtle shadow-soft-lg">
-              <Image
-                src={photo}
-                alt="Omar Faruk - Full Stack Engineer"
-                priority
-                placeholder="blur"
-                sizes="(max-width: 640px) 280px, (max-width: 1024px) 340px, 380px"
-                className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-60" />
-            </div>
-
-            {/* Quiet Floating Badge */}
-            <div className="absolute -bottom-3 left-3 sm:-bottom-4 sm:left-4 z-10">
-              <div className="flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-xl bg-surface/90 backdrop-blur-md border border-border shadow-soft-md">
-                <Sparkles className="w-3.5 h-3.5 text-accent" />
-                <div className="flex flex-col">
-                  <span className="text-[10px] text-text-muted font-medium uppercase tracking-wider">
-                    Omar Faruk
-                  </span>
-                  <span className="text-xs font-semibold text-text-primary">
-                    Full-Stack Developer
-                  </span>
-                </div>
-              </div>
-            </div>
+          <div className="relative w-full max-w-[260px] sm:max-w-[310px] lg:max-w-[340px] aspect-[4/5] rounded-xl overflow-hidden border border-border bg-surface-subtle">
+            <Image
+              src={photo}
+              alt="Omar Faruk"
+              priority
+              placeholder="blur"
+              sizes="(max-width: 640px) 260px, (max-width: 1024px) 310px, 340px"
+              className="w-full h-full object-cover object-top"
+            />
           </div>
         </motion.div>
       </div>
@@ -153,12 +113,10 @@ export default function Hero() {
 const HeroStat = memo(function HeroStat({ value, label }: { value: string; label: string }) {
   return (
     <div className="flex flex-col">
-      <span className="text-2xl sm:text-3xl font-bold tracking-tight text-text-primary mb-0.5">
+      <span className="text-xl sm:text-2xl font-semibold tracking-tight text-text-primary">
         {value}
       </span>
-      <span className="text-[11px] sm:text-xs text-text-muted font-medium leading-tight">
-        {label}
-      </span>
+      <span className="text-xs text-text-muted mt-0.5">{label}</span>
     </div>
   );
 });

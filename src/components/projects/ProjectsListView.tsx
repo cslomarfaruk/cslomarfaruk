@@ -2,7 +2,7 @@
 
 import { motion } from 'motion/react';
 import { PROJECTS, type Project } from '@/src/lib/projects-data';
-import { Github, ExternalLink, ArrowLeft, ArrowUpRight, Sparkles } from 'lucide-react';
+import { Github, ExternalLink, ArrowLeft, ArrowUpRight } from 'lucide-react';
 import Link from 'next/link';
 import { cn } from '@/src/lib/utils';
 import { useLanguage } from '@/lib/i18n';
@@ -12,43 +12,39 @@ export default function ProjectsListView() {
 
   return (
     <main className="min-h-screen pt-28 pb-20 px-4 sm:px-6">
-      <div className="max-w-6xl mx-auto">
-        <div className="mb-12 sm:mb-16">
+      <div className="max-w-5xl mx-auto">
+        <div className="mb-12 sm:mb-14">
           <Link
             href="/"
-            className="inline-flex items-center gap-2 text-xs font-semibold text-text-muted hover:text-accent transition-colors mb-6 group"
+            className="inline-flex items-center gap-2 text-xs font-medium text-text-muted hover:text-text-primary transition-colors mb-6 group"
           >
-            <ArrowLeft className="w-4 h-4 transition-transform group-hover:-translate-x-1" />
+            <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" />
             <span>{language === 'bn' ? 'হোম পেজে ফিরে যান' : 'Back to Home'}</span>
           </Link>
 
-          <motion.div
-            initial={{ opacity: 0, y: 15 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            <div className="pill-badge mb-3">
-              <Sparkles className="w-3.5 h-3.5" />
-              <span>{language === 'bn' ? 'সব প্রজেক্ট' : 'Portfolio'}</span>
-            </div>
-            <h1 className="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-text-primary mb-4 leading-tight">
-              {language === 'bn' ? (
-                <>সব <span className="text-accent">প্রজেক্ট</span></>
-              ) : (
-                <>All <span className="text-accent">Projects</span></>
-              )}
-            </h1>
-            <p className="text-text-secondary max-w-2xl text-sm sm:text-base leading-relaxed">
-              {language === 'bn'
-                ? 'বাস্তব প্রজেক্ট, গবেষণা এবং ওয়েব অ্যাপ্লিকেশনগুলোর একটি সংকলন।'
-                : 'A collection of real-world web apps, AI tools, and research projects I have built.'}
-            </p>
-          </motion.div>
+          <span className="eyebrow-label mb-3">
+            {language === 'bn' ? 'সব প্রজেক্ট' : 'Portfolio'}
+          </span>
+
+          <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-text-primary mb-3 leading-tight">
+            {language === 'bn' ? 'সব প্রজেক্ট' : 'All Projects'}
+          </h1>
+
+          <p className="text-text-secondary max-w-2xl text-sm sm:text-base leading-relaxed">
+            {language === 'bn'
+              ? 'বাস্তব প্রজেক্ট, গবেষণা এবং ওয়েব অ্যাপ্লিকেশনগুলোর একটি সংকলন।'
+              : 'Real-world web apps, AI tools, and research systems I have built.'}
+          </p>
         </div>
 
-        <div className="space-y-12 sm:space-y-16">
+        <div className="space-y-8">
           {PROJECTS.map((project, index) => (
-            <ProjectDetailedCard key={project.slug} project={project} index={index} language={language} />
+            <ProjectDetailedCard
+              key={project.slug}
+              project={project}
+              index={index}
+              language={language}
+            />
           ))}
         </div>
       </div>
@@ -69,31 +65,26 @@ function ProjectDetailedCard({
 
   return (
     <motion.div
-      initial={{ opacity: 0, y: 20 }}
+      initial={{ opacity: 0, y: 12 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
-      transition={{ duration: 0.5, delay: 0.05 }}
+      transition={{ duration: 0.35 }}
       className="editorial-card overflow-hidden"
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
         <div
           className={cn(
-            'lg:col-span-7 relative bg-surface-subtle p-4 sm:p-6 flex flex-col justify-center border-b lg:border-b-0 border-border',
+            'lg:col-span-7 relative bg-surface-subtle aspect-[16/10] lg:aspect-auto overflow-hidden border-b lg:border-b-0 border-border',
             isEven ? 'lg:border-r' : 'lg:order-2 lg:border-l'
           )}
         >
-          <Link href={`/projects/${project.slug}`} className="block relative group overflow-hidden rounded-xl">
+          <Link href={`/projects/${project.slug}`} className="block w-full h-full group">
             <img
               src={project.image}
               alt={project.title}
               loading={index < 2 ? 'eager' : 'lazy'}
-              className="w-full h-auto max-h-[400px] object-cover rounded-xl transition-transform duration-500 group-hover:scale-[1.02]"
+              className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.015]"
             />
-            <div className="absolute top-3 left-3">
-              <span className="pill-badge bg-surface/90 backdrop-blur-md shadow-soft-sm">
-                {project.period}
-              </span>
-            </div>
           </Link>
         </div>
 
@@ -104,37 +95,36 @@ function ProjectDetailedCard({
           )}
         >
           <div>
-            <div className="flex items-center justify-between gap-2 mb-2">
-              <span className="text-xs font-semibold text-accent uppercase tracking-wider">
-                {project.niche}
-              </span>
+            <div className="flex items-center justify-between gap-2 mb-2.5 text-xs font-mono">
+              <span className="text-accent">{project.niche}</span>
+              <span className="text-text-muted">{project.period}</span>
             </div>
 
-            <h2 className="text-xl sm:text-2xl font-bold text-text-primary mb-3">
+            <h2 className="text-xl sm:text-2xl font-semibold text-text-primary mb-3">
               <Link href={`/projects/${project.slug}`} className="hover:text-accent transition-colors">
                 {project.title}
               </Link>
             </h2>
 
-            <p className="text-text-secondary text-sm leading-relaxed mb-6">
+            <p className="text-text-secondary text-sm leading-relaxed mb-5">
               {project.description}
             </p>
 
             <div className="flex flex-wrap gap-1.5 mb-6">
               {project.tags.map((tag) => (
-                <span key={tag} className="pill-badge-neutral text-[11px]">
+                <span key={tag} className="pill-badge-neutral">
                   {tag}
                 </span>
               ))}
             </div>
           </div>
 
-          <div className="pt-5 border-t border-border-subtle flex flex-wrap items-center gap-3">
+          <div className="pt-4 border-t border-border flex flex-wrap items-center gap-2.5">
             <Link
               href={`/projects/${project.slug}`}
-              className="btn-primary text-xs py-2 px-4 rounded-xl"
+              className="btn-primary text-xs py-2 px-3.5"
             >
-              <span>{language === 'bn' ? 'কেস স্টাডি দেখুন' : 'Case Study'}</span>
+              <span>{language === 'bn' ? 'বিস্তারিত দেখুন' : 'Case Study'}</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </Link>
 
@@ -143,7 +133,7 @@ function ProjectDetailedCard({
                 href={project.links.live}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-secondary text-xs py-2 px-3.5 rounded-xl inline-flex items-center gap-1.5"
+                className="btn-secondary text-xs py-2 px-3"
               >
                 <span>Live</span>
                 <ExternalLink className="w-3.5 h-3.5" />
@@ -155,7 +145,7 @@ function ProjectDetailedCard({
                 href={project.links.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-secondary text-xs py-2 px-3 rounded-xl inline-flex items-center gap-1.5 text-text-muted hover:text-text-primary"
+                className="btn-secondary text-xs py-2 px-2.5 text-text-muted hover:text-text-primary"
                 aria-label="GitHub Repository"
               >
                 <Github className="w-3.5 h-3.5" />
