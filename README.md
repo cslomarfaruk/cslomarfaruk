@@ -3,7 +3,7 @@
 # Omar Faruk
 
 **Full-Stack Developer & Linux Infrastructure Engineer**  
-Sylhet, Bangladesh &middot; B.Sc. in CSE (Distinction, 3.75 / 4.00)
+Sylhet, Bangladesh &middot; B.Sc. in CSE (3.75 / 4.00)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-devcsl.tech-0F766E?style=for-the-badge)](https://devcsl.tech)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-csl--omarfaruk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/csl-omarfaruk/)
