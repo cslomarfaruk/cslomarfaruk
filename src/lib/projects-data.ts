@@ -21,7 +21,6 @@ export interface Project {
   videoUrl: string;
   full_stack_details?: string[];
   team_members?: string[];
-  publications?: { title: string; venue: string; url: string }[];
 }
 
 export const PROJECTS: Project[] = [
@@ -144,18 +143,11 @@ export const PROJECTS: Project[] = [
     slug: 'certichain',
     title: 'CertiChain',
     niche: 'Blockchain / ZK-Proofs',
-    impact: 'Final year thesis accepted at ICCIT 2026 — certificate verification using zero-knowledge proofs and face recognition.',
+    impact: 'Final year thesis — certificate verification using zero-knowledge proofs and face recognition.',
     period: 'Thesis (2026)',
     description: 'A blockchain certificate issuing and verification platform built for my final year thesis. It uses zero-knowledge proofs so anyone can verify a certificate without exposing private student data, plus face recognition for identity checks.',
     role: 'Full-stack developer for the web app, blockchain integration, ZK-proof flow, face verification, role-based access, and deployment. Built together with Labib Al Faisal and Jarin Siddiqua.',
     team_members: ['Md. Omar Faruk (Full-Stack Developer)', 'Labib Al Faisal', 'Jarin Siddiqua'],
-    publications: [
-      {
-        title: 'CertiChain: Blockchain-Based Certificate Generation & Verification with ZK-Proofs',
-        venue: 'ICCIT 2026 (International Conference on Computer and Information Technology)',
-        url: '/certichain/ICCIT_Paper.pdf'
-      }
-    ],
     features_detailed: [
       {
         category: 'Blockchain & Cryptography',

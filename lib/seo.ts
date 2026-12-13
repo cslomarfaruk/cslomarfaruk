@@ -16,7 +16,7 @@ function personSchema() {
     url: SITE_URL,
     image: `${SITE_URL}/logo.png`,
     description:
-      "Omar Faruk is a Full-Stack Software & DevOps Engineer (B.Sc. in CSE, Sylhet Engineering College, SUST-affiliated) with 3+ years of experience shipping production platforms, real-time AI/computer vision pipelines, zero-knowledge blockchain verification systems (ICCIT 2026), and hardened cloud infrastructure.",
+      "Omar Faruk is a Full-Stack Software & DevOps Engineer (B.Sc. in CSE, Sylhet Engineering College, SUST-affiliated) with 3+ years of experience shipping production platforms, real-time AI/computer vision pipelines, zero-knowledge blockchain verification systems, and Linux VPS infrastructure.",
     sameAs: [
       "https://github.com/cslomarfaruk",
       "https://www.linkedin.com/in/csl-omarfaruk/",
@@ -207,7 +207,7 @@ function webpageSchema() {
     url: SITE_URL,
     name: "Omar Faruk — Full-Stack Software & DevOps Engineer | DEV.CSL",
     description:
-      "Full-stack software engineer with 3+ years of experience shipping production platforms, AI/CV pipelines, blockchain verification research (ICCIT 2026), and cloud infrastructure.",
+      "Full-stack software engineer with 3+ years of experience shipping production platforms, AI/CV pipelines, blockchain verification, and cloud infrastructure.",
     isPartOf: { "@id": WEBSITE_ID },
     about: { "@id": PERSON_ID },
     breadcrumb: { "@id": `${SITE_URL}/#breadcrumb` },

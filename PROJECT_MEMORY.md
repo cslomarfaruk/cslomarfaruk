@@ -37,7 +37,7 @@ cslomarfaruk/
 ├── lib/
 │   ├── i18n.tsx                   # LanguageProvider & useLanguage hook
 │   └── seo.ts                     # JSON-LD schema generator
-├── public/                        # Project screenshots, CV PDF, thesis/paper PDFs, icons
+├── public/                        # Project screenshots, CV PDF, thesis PDF, icons
 └── src/
     ├── components/
     │   ├── layout/                # Navbar, FloatingWhatsApp, PageTransition

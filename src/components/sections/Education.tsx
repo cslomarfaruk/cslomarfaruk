@@ -5,12 +5,10 @@ import { motion, AnimatePresence } from 'motion/react';
 import Link from 'next/link';
 import {
   Award,
-  FileText,
   BookOpen,
   ArrowUpRight,
   LineChart,
   X,
-  ExternalLink,
 } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 import { cn } from '@/src/lib/utils';
@@ -126,38 +124,6 @@ export default function Education() {
               >
                 <BookOpen className="w-3.5 h-3.5 text-text-muted" />
                 <span>{edu.thesis_pdf_label}</span>
-              </a>
-            </div>
-          </div>
-
-          <div className="editorial-card p-6 flex flex-col justify-between">
-            <div>
-              <div className="flex items-center justify-between gap-2 mb-2.5">
-                <span className="text-xs font-mono uppercase tracking-wider text-accent">
-                  Conference Paper
-                </span>
-                <span className="text-xs text-text-muted font-mono">ICCIT 2026</span>
-              </div>
-
-              <h4 className="text-base sm:text-lg font-semibold text-text-primary mb-2">
-                {edu.publication_title}
-              </h4>
-
-              <p className="text-sm text-text-secondary leading-relaxed mb-5">
-                {edu.publication_desc}
-              </p>
-            </div>
-
-            <div className="pt-4 border-t border-border">
-              <a
-                href="/certichain/ICCIT_Paper.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="btn-secondary text-xs py-1.5 px-3"
-              >
-                <FileText className="w-3.5 h-3.5 text-text-muted" />
-                <span>{edu.publication_link_label}</span>
-                <ExternalLink className="w-3 h-3 text-text-muted" />
               </a>
             </div>
           </div>

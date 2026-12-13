@@ -92,9 +92,6 @@
     "thesis_title": "Final Year Thesis: CertiChain",
     "thesis_desc": "Blockchain-based certificate issuing and verification using zero-knowledge proofs and face recognition.",
     "thesis_link_label": "View Project",
-    "thesis_pdf_label": "Thesis Report",
-    "publication_title": "Research Paper Accepted at ICCIT 2026",
-    "publication_desc": "Co-authored paper on privacy-preserving academic certificate verification.",
-    "publication_link_label": "Read Paper (PDF)"
+    "thesis_pdf_label": "Thesis Report"
   }
 }

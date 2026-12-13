@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     template: "%s | Omar Faruk — DEV.CSL",
   },
   description:
-    "Full-stack software engineer and DevOps architect (CSE, SUST-affiliated). Creator of the SEC Admission Portal, CertiChain (ICCIT 2026), Detect Vehicle AI, and Hive. Specializing in Next.js, TypeScript, distributed systems, and production cloud infrastructure.",
+    "Full-stack developer (CSE, SUST-affiliated). Creator of the SEC Admission Portal, Impex Eco Tech, CertiChain, Detect Vehicle AI, and Hive. Specializing in Next.js, TypeScript, backend systems, and Linux VPS infrastructure.",
   keywords: [
     "Omar Faruk",
     "cslomarfaruk",
@@ -98,7 +98,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Omar Faruk — Full-Stack Software & DevOps Engineer | DEV.CSL",
     description:
-      "Production web platforms, AI/computer vision pipelines, blockchain verification systems (ICCIT 2026), and resilient cloud infrastructure.",
+      "Production web platforms, AI/computer vision pipelines, blockchain verification systems, and reliable cloud infrastructure.",
     url: "https://devcsl.tech",
     siteName: "DEV.CSL",
     locale: "en_US",
@@ -118,7 +118,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Omar Faruk — Full-Stack Software & DevOps Engineer | DEV.CSL",
     description:
-      "Full-stack software engineer building production SaaS, AI/CV systems, blockchain verification (ICCIT 2026), and cloud infrastructure.",
+      "Full-stack developer building production web apps, AI/CV systems, blockchain verification, and cloud infrastructure.",
     images: ["/logo.png"],
     creator: "@cslomarfaruk",
   },

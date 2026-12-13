@@ -144,43 +144,24 @@ export default function ProjectCaseStudyView({ project }: { project: Project }) 
               </div>
             )}
 
-            {project.publications && project.publications.length > 0 && (
+            {project.slug === 'certichain' && (
               <div className="editorial-card p-5">
                 <span className="text-xs font-mono uppercase tracking-wider text-accent block mb-3">
-                  Publications
+                  Thesis Documentation
                 </span>
-                <div className="flex flex-col gap-3">
-                  {project.publications.map((pub) => (
-                    <a
-                      key={pub.url}
-                      href={pub.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group p-3 rounded-lg border border-border bg-surface-subtle hover:border-border-hover transition-colors"
-                    >
-                      <span className="text-sm font-medium text-text-primary group-hover:text-accent transition-colors block mb-1">
-                        {pub.title}
-                      </span>
-                      <span className="text-xs text-text-muted">{pub.venue}</span>
-                    </a>
-                  ))}
-
-                  {project.slug === 'certichain' && (
-                    <a
-                      href="/certichain/CertiChain_Thesis_Report.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group p-3 rounded-lg border border-border bg-surface-subtle hover:border-border-hover transition-colors"
-                    >
-                      <span className="text-sm font-medium text-text-primary group-hover:text-accent transition-colors block mb-1">
-                        Full Thesis Report
-                      </span>
-                      <span className="text-xs text-text-muted">
-                        Complete thesis book with system design and evaluation
-                      </span>
-                    </a>
-                  )}
-                </div>
+                <a
+                  href="/certichain/CertiChain_Thesis_Report.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group block p-3 rounded-lg border border-border bg-surface-subtle hover:border-border-hover transition-colors"
+                >
+                  <span className="text-sm font-medium text-text-primary group-hover:text-accent transition-colors block mb-1">
+                    Full Thesis Report (PDF)
+                  </span>
+                  <span className="text-xs text-text-muted">
+                    Complete thesis book with system design and evaluation
+                  </span>
+                </a>
               </div>
             )}
           </div>
