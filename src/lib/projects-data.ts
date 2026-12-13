@@ -125,7 +125,7 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    slug: 'greenway-academy',
+    slug: 'dna-health-cold-chain', title: 'DNA Health Cold Chain', niche: 'Hospital Pharmacy System', impact: 'Cold chain medicine dispatch with safety checks before sending.', period: 'Case Study', description: 'Hospital pharmacy cold chain dispatch. A nurse asks for medicine. The pharmacist checks the order. If patient, medicine, dose, strength and route match, the pharmacist can send it. If anything does not match, dispatch is blocked.', role: 'I built the full system alone. Frontend, backend, database and deployment.', highlights: ['Checks floor request, FHIR prescription and HL7 order together', 'RxNorm medicine and dose check', 'Only pharmacist can dispatch', 'Audit record after dispatch', 'Nurse alerts have no patient private data'], tags: ['React', 'TypeScript', 'PostgreSQL', 'Docker', 'FHIR'], links: { live: 'https://github.com/cslomarfaruk/dna-health-coldchain', github: 'https://github.com/cslomarfaruk/dna-health-coldchain' }, image: '/logo.png', gallery: [] }, { slug: 'greenway-academy',
     title: 'Greenway Academy',
     niche: 'Education Platform',
     impact: 'Live education platform with Qualifi UK diploma pathways and online student applications.',
