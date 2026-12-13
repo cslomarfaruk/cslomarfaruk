@@ -32,7 +32,18 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    slug: 'impex-management-system', title: 'Impex Eco Tech Management System', niche: 'Company Management System', impact: 'One system for purchasing, stock, factory, sales, accounts and staff.', period: 'Client Project', description: 'I built a management system for Impex Eco Tech. It is a big system. Purchasing, inventory, manufacturing, sales, accounting, employees and payroll are all in one place. Many people use it, so it has roles and access control. There are 9 roles. Each role has its own permissions by module. Admin can edit permissions, see audit logs and active sessions, and approve high value orders. Demo: https://ecotechmanagement-gamma.vercel.app User: admin Password: admin123', role: 'I built the full system alone. Frontend, backend, database and deployment.', highlights: ['Purchasing, inventory, manufacturing, sales, accounting and payroll in one system', '9 roles with access control by module', 'Approvals, audit logs and active session control', 'Live demo with public demo login: admin / admin123'], tags: ['Next.js', 'TypeScript', 'ERP', 'RBAC', 'Docker'], links: { live: 'https://ecotechmanagement-gamma.vercel.app', github: 'https://github.com/cslomarfaruk/impex-ecotech-case-study' }, image: '/logo.png', gallery: [] }, { slug: 'sec-admission-portal',
+    slug: 'impex-management-system', title: 'Impex Eco Tech Management System', niche: 'Company Management System', impact: 'One system for purchasing, stock, factory, sales, accounts and staff.', period: 'Client Project', description: 'I built a management system for Impex Eco Tech. It is a big system. Purchasing, inventory, manufacturing, sales, accounting, employees and payroll are all in one place. Many people use it, so it has roles and access control. There are 9 roles. Each role has its own permissions by module. Admin can edit permissions, see audit logs and active sessions, and approve high value orders. Demo: https://ecotechmanagement-gamma.vercel.app User: admin Password: admin123', role: 'I built the full system alone. Frontend, backend, database and deployment.', highlights: ['Purchasing, inventory, manufacturing, sales, accounting and payroll in one system', '9 roles with access control by module', 'Approvals, audit logs and active session control', 'Live demo with public demo login: admin / admin123'], tags: ['Next.js', 'TypeScript', 'ERP', 'RBAC', 'Docker'], links: { live: 'https://ecotechmanagement-gamma.vercel.app', github: 'https://github.com/cslomarfaruk/impex-ecotech-case-study' },
+    image: '/impex-management-system/dashboard.png',
+    gallery: [
+      { url: '/impex-management-system/dashboard.png', description: 'Executive Dashboard' },
+      { url: '/impex-management-system/roles-access.png', description: 'User Roles & Access Rules (9 roles)' },
+      { url: '/impex-management-system/inventory.png', description: 'Warehouse Stock Ledger & Reorder Alerts' },
+      { url: '/impex-management-system/accounting-payroll.png', description: 'Accounting & Finance Overview' },
+      { url: '/impex-management-system/payroll.png', description: 'Staff & Monthly Payroll' },
+      { url: '/impex-management-system/manufacturing.png', description: 'Production Batches & Floor Control' },
+      { url: '/impex-management-system/purchasing.png', description: 'Purchases & Warehouse Receipts' },
+      { url: '/impex-management-system/sales.png', description: 'Sales & Invoices' },
+    ] }, { slug: 'sec-admission-portal',
     title: 'SEC Admission Portal',
     niche: 'University Admission System',
     impact: 'Live in production since 2024 for Sylhet Engineering College.',
