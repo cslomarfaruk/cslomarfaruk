@@ -2,13 +2,11 @@
 
 # Omar Faruk
 
-**Full-Stack Developer & Linux Infrastructure Engineer**  
-Sylhet, Bangladesh &middot; B.Sc. in CSE (3.75 / 4.00)
+**Full-Stack Developer | DevOps, Linux, Docker, CI/CD**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-devcsl.tech-0F766E?style=for-the-badge)](https://devcsl.tech)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-csl--omarfaruk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/csl-omarfaruk/)
-[![Email](https://img.shields.io/badge/Email-cslomarfaruk%40gmail.com-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:cslomarfaruk@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B880_1839--467728-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801839467728)
+Sylhet, Bangladesh · B.Sc. in CSE
+
+[Portfolio](https://devcsl.tech) · [LinkedIn](https://www.linkedin.com/in/csl-omarfaruk/) · [Email](mailto:cslomarfaruk@gmail.com)
 
 </div>
 
@@ -16,41 +14,43 @@ Sylhet, Bangladesh &middot; B.Sc. in CSE (3.75 / 4.00)
 
 ### What I Build
 
-I build software that has to work when it actually matters — university admission portals under national deadline traffic, custom business ERPs, real-time web apps, and computer vision pipelines.
-
-I like owning the full stack: designing clean interfaces, writing reliable APIs, modeling relational databases, and running the production Linux servers (**Hostinger KVM 4**, **DigitalOcean**) that keep everything online.
-
----
+I build software that has to work when it actually matters — university admission portals, bilingual corporate platforms, and internal tools businesses run on. For 3+ years I have worked solo end to end: product decisions, frontend, backend, database, Linux deployment, and support after launch.
 
 ### Highlighted Projects
 
-| Project | What It Does | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **SEC Admission Portal** | Undergraduate admissions for Sylhet Engineering College (**live since 2024**) — OTP auth, SSLCommerz payments, seat plans, and RBAC admin tools. | `Next.js` `MySQL` `Prisma` `Docker` `Cloudflare` | [Live](https://admission.sec.ac.bd/) &middot; [Case Study](https://devcsl.tech/projects/sec-admission-portal) |
-| **Impex Eco Tech** | Live bilingual (`EN` / `বাংলা`) industrial catalog across 8 sectors, with **custom ERP software** currently in active development. | `Next.js` `TypeScript` `Tailwind` `ERP` `Linux VPS` | [Live](https://www.impexecotech.com) &middot; [Case Study](https://devcsl.tech/projects/impex-eco-tech) |
-| **Greenway Academy** | Ongoing education platform with Qualifi UK diploma pathways, course pages, and online student applications. | `Next.js` `TypeScript` `Tailwind` | [Live](https://greenway-academy.com) &middot; [Case Study](https://devcsl.tech/projects/greenway-academy) |
-| **CertiChain** | Final-year thesis project — verifies academic certificates on-chain using zero-knowledge proofs and face recognition. | `Next.js` `Blockchain` `ZK-Proofs` `Face Recognition` | [Live](https://c.devcsl.tech) &middot; [Case Study](https://devcsl.tech/projects/certichain) |
-| **Detect Vehicle AI** | Real-time vehicle detection and speed estimation across live camera streams, photos, and videos over WebSockets. | `FastAPI` `YOLOv8` `ONNX` `Next.js` `WebSockets` | [Live](https://vehicle.devcsl.tech) &middot; [Case Study](https://devcsl.tech/projects/detect-vehicle-ai) |
-| **Hive** | Real-time social app with live feeds, friend graphs, group chat, and multiplayer Connect 4 & 9x9 Ultimate Tic-Tac-Toe. | `React` `TypeScript` `Firebase` `Tailwind` | [Live](https://hive.devcsl.tech/) &middot; [Case Study](https://devcsl.tech/projects/hive-social-media) |
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **SEC Admission Portal** | Production admission system for Sylhet Engineering College — applications, payments, admit cards, seat planning | Next.js, MySQL, Prisma, Docker, Cloudflare | [Live](https://admission.sec.ac.bd) · [Case study](https://github.com/cslomarfaruk/sec-admission) |
+| **Impex Eco Tech** | Live bilingual (English/বাংলা) industrial catalog across 8 sectors, with a custom ERP in development | Next.js, TypeScript, Tailwind CSS | [Live](https://www.impexecotech.com) · [Case study](https://github.com/cslomarfaruk/impex-ecotech-case-study) |
+| **Greenway Academy** | New academy platform in development; current site remains live | Next.js, TypeScript, Tailwind CSS | [Live](https://greenway-academy.com) · [Case study](https://github.com/cslomarfaruk/greenway-academy-case-study) |
+| **DNA Health** | Hospital pharmacy cold-chain dispatch platform | React, TypeScript, PostgreSQL, Docker | [Code](https://github.com/cslomarfaruk/dna-health-coldchain) |
+| **ManageMed** | Healthcare platform and Bangladesh clinic directory | Next.js, TypeScript, shadcn/ui | [Code](https://github.com/cslomarfaruk/medicare-bd) |
+| **Hive** | Real-time social platform with feed, group chat, and multiplayer games | React, TypeScript, Firebase, Tailwind CSS | [Live](https://hive.devcsl.tech) · [Code](https://github.com/cslomarfaruk/hive-network) |
+| **CertiChain** | Verifiable digital certificate platform with QR verification | Next.js, TypeScript, PostgreSQL | [Live](https://certichain.devcsl.tech) |
+| **Detect Vehicle AI** | Vehicle detection and Bangladeshi license plate reading | FastAPI, YOLOv8, PaddleOCR, Next.js | [Public mobile app](https://github.com/cslomarfaruk/vehicle-detection-mobile-app-) |
 
----
+### Selected Client Work — Private Codebases
+
+Several client projects live in private repositories, so the pinned repositories on this profile are public case studies and showcase projects instead of client source code:
+
+- **Sylhet Engineering College** — admission portal in production; public case study: [sec-admission](https://github.com/cslomarfaruk/sec-admission)
+- **Impex Eco Tech** — corporate catalog and management/ERP system; public case study: [impex-ecotech-case-study](https://github.com/cslomarfaruk/impex-ecotech-case-study)
+- **Greenway Academy** — new platform in development; public case study: [greenway-academy-case-study](https://github.com/cslomarfaruk/greenway-academy-case-study)
+
+Architecture and delivery details for private client work are available on request.
 
 ### Core Stack
 
-<p>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,python,fastapi,tailwind,mysql,postgres,prisma,firebase,docker,linux,cloudflare,vercel,git" alt="Tech Stack" />
-  </a>
-</p>
-
-- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Motion
-- **Backend & AI:** Node.js, FastAPI (Python), YOLOv8 / ONNX, WebSockets, REST & Webhooks
-- **Databases:** MySQL, PostgreSQL, Prisma ORM, Firebase
-- **Infrastructure:** 2+ years managing Linux VPS servers (**Hostinger KVM 4**, **DigitalOcean**), Docker, Vercel, Cloudflare (WAF & Turnstile)
-
----
+**Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui  
+**Backend:** Node.js, NestJS, Express, FastAPI, REST APIs  
+**Data:** PostgreSQL, MySQL, MongoDB, Prisma, Firebase  
+**DevOps:** Linux, Docker, Traefik, Nginx, GitHub Actions, Cloudflare
 
 ### Right Now
 
-- Building custom **ERP software** for [Impex Eco Tech Limited](https://www.impexecotech.com) and expanding [Greenway Academy](https://greenway-academy.com)
-- Open to **Full-Stack / DevOps roles** and select product builds — [let's talk](mailto:cslomarfaruk@gmail.com)
+- Building the Greenway Academy platform and the Impex Eco Tech ERP
+- Open to full-stack / DevOps roles and client projects — on-site, hybrid, or remote
+
+### Contact
+
+Email: [cslomarfaruk@gmail.com](mailto:cslomarfaruk@gmail.com) · Portfolio: [devcsl.tech](https://devcsl.tech) · LinkedIn: [csl-omarfaruk](https://www.linkedin.com/in/csl-omarfaruk/)
