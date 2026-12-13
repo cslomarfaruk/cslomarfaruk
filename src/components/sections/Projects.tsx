@@ -2,16 +2,15 @@
 
 import { motion } from 'motion/react';
 import Link from 'next/link';
-import { ArrowUpRight, FolderOpen, ExternalLink, Github, Sparkles } from 'lucide-react';
+import { ArrowUpRight, FolderOpen, Sparkles } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 import { cn } from '@/src/lib/utils';
 import { PROJECTS, type Project } from '@/src/lib/projects-data';
 
 export default function Projects() {
   const { t, language } = useLanguage();
-  // Highlight top 4 flagship projects on homepage
+  // Highlight top 4 projects on homepage
   const [featured, ...otherProjects] = PROJECTS;
-  const showcaseProjects = [featured, ...otherProjects.slice(0, 3)];
 
   return (
     <section
@@ -74,7 +73,7 @@ export default function Projects() {
                 className="w-full h-full object-cover rounded-xl transition-transform duration-500 group-hover:scale-[1.02]"
               />
               <span className="absolute top-4 left-4 sm:top-6 sm:left-6 pill-badge bg-surface/90 backdrop-blur-md shadow-soft-sm">
-                {language === 'bn' ? 'ফিচার্ড কেস স্টাডি' : 'Featured Production Case'}
+                {language === 'bn' ? 'ফিচার্ড প্রজেক্ট' : 'Featured Project'}
               </span>
             </div>
 
@@ -185,7 +184,7 @@ export default function Projects() {
           href="/projects"
           className="btn-secondary text-sm py-2.5 px-6 inline-flex items-center gap-2 group"
         >
-          <span>{language === 'bn' ? 'সবগুলো প্রজেক্ট এবং কেস স্টাডি দেখুন' : 'Explore All Projects & Architecture'}</span>
+          <span>{language === 'bn' ? 'সব প্রজেক্ট দেখুন' : 'See All Projects'}</span>
           <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
         </Link>
       </div>

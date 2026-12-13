@@ -1,19 +1,19 @@
 /* TEAM */
-Lead Developer: Omar Faruk (cslomarfaruk)
+Lead Engineer: Omar Faruk (cslomarfaruk)
 Contact: omar@devcsl.tech
 Twitter: @cslomarfaruk
-GitHub: github.com/cslomarfaruk
-LinkedIn: linkedin.com/in/csl-omarfaruk/
+GitHub: https://github.com/cslomarfaruk
+LinkedIn: https://www.linkedin.com/in/csl-omarfaruk/
 
 /* SITE */
-Last Update: 2026-05-09
+Last Update: 2026-12-13
 Language: English, Bengali
-Standards: HTML5, CSS3, JavaScript, Next.js
-Components: React 19, TypeScript, Tailwind CSS
-Hosting: Neon Database, Vercel/Docker
-Code Repository: https://github.com/cslomarfaruk/cslomarfaruk
+Standards: HTML5, CSS3, TypeScript, Next.js 15
+Components: React 19, Tailwind CSS v4, Motion
+Hosting: Vercel
+Repository: https://github.com/cslomarfaruk/cslomarfaruk
 
 /* SITE INFO */
-Name: DEV CSL
-Description: Premium Web Engineering Studio
+Name: DEV.CSL — Omar Faruk
+Description: Full-Stack Software Engineer, Systems Architect & DevOps Engineer
 URL: https://devcsl.tech

@@ -36,7 +36,8 @@ export default function Turnstile({
   onVerify,
   onExpire,
   onError,
-  siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || '1x00000000000000000000AA',
+  siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ||
+    (process.env.NODE_ENV !== 'production' ? '1x00000000000000000000AA' : ''),
 }: TurnstileProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const widgetIdRef = useRef<string | null>(null);
@@ -54,6 +55,7 @@ export default function Turnstile({
   onErrorRef.current = onError;
 
   useEffect(() => {
+    if (!siteKey) return;
     let isMounted = true;
     const scriptId = 'cf-turnstile-script';
 
@@ -124,6 +126,14 @@ export default function Turnstile({
       }
     };
   }, [siteKey]); // ONLY depend on siteKey, NEVER re-mount on callback changes!
+
+  if (!siteKey) {
+    return (
+      <div className="w-full rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-xs text-amber-600 dark:text-amber-400">
+        Security verification is not configured. Please contact directly via WhatsApp or email.
+      </div>
+    );
+  }
 
   return (
     <div className="w-full flex flex-col gap-1.5">

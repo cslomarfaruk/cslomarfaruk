@@ -14,6 +14,7 @@ export default function Contact() {
   const [isSuccess, setIsSuccess] = useState(false);
   const [turnstileToken, setTurnstileToken] = useState<string>('');
   const [turnstileError, setTurnstileError] = useState<string | null>(null);
+  const [submitError, setSubmitError] = useState<string | null>(null);
 
   const handleVerify = useCallback((token: string) => {
     setTurnstileToken(token);
@@ -27,13 +28,14 @@ export default function Contact() {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
-    businessType: 'Business / Founder',
+    businessType: 'Business',
     budget: '$500 - $2,000',
     message: '',
   });
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    setSubmitError(null);
 
     if (!turnstileToken) {
       setTurnstileError(
@@ -63,12 +65,21 @@ export default function Contact() {
         setIsSuccess(true);
         setTurnstileToken('');
       } else {
-        const data = await response.json();
-        alert(data.error || 'Something went wrong. Please reach out via WhatsApp.');
+        const data = await response.json().catch(() => ({}));
+        setSubmitError(
+          data.error ||
+            (language === 'bn'
+              ? 'বার্তা পাঠানো যায়নি। অনুগ্রহ করে হোয়াটসঅ্যাপে যোগাযোগ করুন।'
+              : 'Unable to send message. Please reach out via WhatsApp or email.')
+        );
       }
     } catch (error) {
       console.error('Submission error:', error);
-      alert('Network error. Please try reaching out directly via WhatsApp.');
+      setSubmitError(
+        language === 'bn'
+          ? 'নেটওয়ার্ক ত্রুটি। অনুগ্রহ করে হোয়াটসঅ্যাপে যোগাযোগ করুন।'
+          : 'Network error. Please try reaching out directly via WhatsApp.'
+      );
     } finally {
       setIsSubmitting(false);
     }
@@ -274,6 +285,16 @@ export default function Contact() {
                     )}
                   </div>
 
+                  {/* Submit Error */}
+                  {submitError && (
+                    <div
+                      role="alert"
+                      className="rounded-xl border border-red-500/30 bg-red-500/10 px-4 py-3 text-xs font-medium text-red-600 dark:text-red-400"
+                    >
+                      {submitError}
+                    </div>
+                  )}
+
                   {/* Submit Button */}
                   <button
                     type="submit"
@@ -319,7 +340,7 @@ export default function Contact() {
                     setFormData({
                       name: '',
                       email: '',
-                      businessType: 'Business / Founder',
+                      businessType: 'Business',
                       budget: '$500 - $2,000',
                       message: '',
                     });

@@ -1,65 +1,65 @@
-# DEV.CSL Portfolio - Project Memory
+# DEV.CSL Portfolio — Project Memory
 
 > **Agent Note:** Read this document first to understand the architecture, design tokens, and conventions of the project before making modifications. Update this document when major structural or architectural changes occur.
 
 ## 1. Project Overview
-A premium web engineering studio portfolio for **Omar Faruk (DEV.CSL)**. The project is designed with a heavy emphasis on modern, high-performance UI (glassmorphism, subtle micro-interactions, hardware-accelerated animations) and SEO optimization.
+Personal developer portfolio and case-study showcase for **Omar Faruk (`devcsl.tech`)**. Built with a clean, fast editorial UI, bilingual support (English & Bengali), light/dark/system themes, and static project case studies.
 
 ## 2. Tech Stack
-- **Framework:** Next.js 15.1.7 (App Router, Turbopack)
+- **Framework:** Next.js 15.5.x (App Router)
 - **Library:** React 19
-- **Styling:** Tailwind CSS v4, PostCSS, Framer Motion v12
-- **Icons:** Lucide React
-- **Themes:** `next-themes` (Dark/Light mode support)
-- **Forms/Mails:** Nodemailer
-- **Language:** TypeScript
-- **Deployment:** Docker, Docker Compose (Standalone Next.js output)
+- **Language:** TypeScript (strict mode)
+- **Styling & Motion:** Tailwind CSS v4 (`@theme` tokens in `app/globals.css`), `motion` (Framer Motion v12)
+- **Fonts:** `Inter`, `JetBrains Mono`, `Noto Sans Bengali` via `next/font/google`
+- **Icons:** `lucide-react`
+- **Themes:** Custom `ThemeProvider` (`src/components/ThemeProvider.tsx`, storageKey `devcsl-theme`)
+- **Forms & Bot Protection:** Nodemailer (`app/api/contact/route.ts`) + Cloudflare Turnstile (`src/components/Turnstile.tsx`)
+- **Deployment:** Vercel (standard Next.js serverless + static/SSG output)
 
 ## 3. Directory Structure
 ```text
-devcsl/
-├── app/                  # Next.js 15 App Router
-│   ├── api/              # API Routes (e.g., contact form)
-│   ├── layout.tsx        # Root layout with providers & structural components
-│   ├── page.tsx          # Main entry page
-│   ├── globals.css       # Global styling & Tailwind directives
-│   └── sitemap.ts / robots.ts # SEO components
-├── src/
-│   ├── components/
-│   │   ├── layout/       # Structural UI (Navbar, Footer, FloatingNav, WhatsApp)
-│   │   ├── sections/     # Main page sections (Hero, Projects, Services, Contact, etc.)
-│   │   ├── ThemeProvider.tsx # Theme handling
-│   │   └── ThemeToggle.tsx   # Theme switcher
-│   ├── lib/              # Utilities (utils.ts) & i18n implementation
-│   └── index.css         # Legacy/Alias CSS file for Tailwind base
-├── content/              # Static content / copy (likely JSON or markdown)
-├── public/               # Static assets, images, and logos
-└── scripts/              # deploy.sh, Dockerfile, docker-compose.yml
+cslomarfaruk/
+├── app/
+│   ├── api/contact/route.ts       # Rate-limited, Turnstile-verified contact endpoint
+│   ├── projects/
+│   │   ├── page.tsx               # Projects archive (Server Component + metadata)
+│   │   └── [slug]/page.tsx        # Static-generated case studies (generateStaticParams)
+│   ├── globals.css                # Tailwind v4 theme variables & design system classes
+│   ├── performance.css            # Reduced-motion, text rendering, GPU helpers
+│   ├── layout.tsx                 # Root layout, Google fonts, metadata, providers
+│   ├── page.tsx                   # Homepage + JSON-LD structured data
+│   ├── manifest.ts                # Serves /manifest.webmanifest
+│   ├── robots.ts                  # Serves /robots.txt
+│   └── sitemap.ts                 # Dynamic /sitemap.xml including all project pages
+├── content/
+│   ├── en.json                    # English copy
+│   └── bn.json                    # Bengali copy
+├── lib/
+│   ├── i18n.tsx                   # LanguageProvider & useLanguage hook
+│   └── seo.ts                     # JSON-LD schema generator
+├── public/                        # Project screenshots, CV PDF, thesis/paper PDFs, icons
+└── src/
+    ├── components/
+    │   ├── layout/                # Navbar, FloatingWhatsApp, PageTransition
+    │   ├── projects/              # ProjectsListView, ProjectCaseStudyView
+    │   ├── sections/              # Hero, Services, Mentorship, Projects, Education, Contact, Footer
+    │   ├── ThemeProvider.tsx      # Dark / Light / System theme context
+    │   ├── ThemeToggle.tsx        # Theme switcher dropdown
+    │   └── Turnstile.tsx          # Cloudflare Turnstile widget wrapper
+    └── lib/
+        ├── projects-data.ts       # Project metadata, features, and screenshot galleries
+        └── utils.ts               # cn() Tailwind class merge helper
 ```
 
 ## 4. UI & Design System Guidelines
-The project has a highly specific visual identity that must be maintained:
-- **Primary Fonts:** Inter (Sans), Noto Sans Bengali, JetBrains Mono (Monospace)
-- **Brand Colors:** Emerald/Accent (`#10b981`), heavily reliant on Zinc and dark Brand (`#050505`) shades.
-- **Glassmorphism:** The core aesthetic relies on glassy cards. Use predefined utility classes from `globals.css`:
-  - `.glass`: Main glass background with backdrop blur and inner shadow.
-  - `.glass-clean`: Transparent border-heavy glass.
-  - `.glass-accent`: Emerald-tinted glass for highlighted elements.
-  - `.section-shell`: Outer container styling for large sections.
-- **Typography:**
-  - `.mono-label`: Small, tracked-out uppercase monospace text for sub-headers and technical labels.
-  - `.text-gradient`: White to Emerald text gradient.
-- **Animations:**
-  - GPU acceleration is explicitly enabled on demanding components (e.g., `.gpu-accelerated`, `transform: translateZ(0)`).
-  - Framer motion is used for page transitions (`PageTransition.tsx`) and scroll reveal animations inside `sections/`.
+- **Fonts:** `Inter` (`--font-inter`), `Noto Sans Bengali` (`--font-noto-bengali`), `JetBrains Mono` (`--font-jetbrains-mono`).
+- **Colors:** Defined via CSS variables in `app/globals.css`:
+  - Light mode: `#fcfcfd` background (`--theme-brand`), `#0f766e` teal accent (`--theme-accent`).
+  - Dark mode: `#09090b` background (`--theme-brand`), `#14b8a6` teal accent (`--theme-accent`).
+- **Reusable Classes (`app/globals.css`):** `.editorial-card`, `.pill-badge`, `.pill-badge-neutral`, `.btn-primary`, `.btn-secondary`, `.glass-nav`.
 
-## 5. Development Conventions
-- **Component Architecture:** Keep structural components in `src/components/layout/` and page content sections in `src/components/sections/`.
-- **State & Context:** Minimal global state. Relies on standard React contexts (like `ThemeProvider`, `LanguageProvider`).
-- **Styling:** Avoid inline styles. Use Tailwind utility classes or custom classes defined in `globals.css` if reusability is needed across multiple elements (like `.glass`).
-- **SEO Optimization:** `layout.tsx` is heavily loaded with OpenGraph, Twitter Cards, Alternate languages, and structured metadata. Make sure to preserve these if altering metadata.
-
-## 6. Scripts & Commands
-- `npm run dev`: Starts the Next.js dev server with Turbopack.
-- `npm run build`: Creates a production build (Standalone output is configured in `next.config.mjs`).
-- **Docker Deployment:** Follow instructions in `DOCKER_DEPLOY_GUIDE.md` and use `deploy.sh` to spin up production containers.
+## 5. Development & Deployment Conventions
+- **Copy & Tone:** Keep UI text and project descriptions concise, direct, and free of jargon (KISS). Update both `content/en.json` and `content/bn.json` together.
+- **Security:** `app/api/contact/route.ts` fails closed in production if `TURNSTILE_SECRET_KEY` or `SMTP_*` env vars are missing, escapes HTML in email payloads, and enforces per-instance IP rate limiting.
+- **Verification:** Run `npx tsc --noEmit` and `npm run build` before committing or deploying.
+- **Environment Variables (Vercel):** `SMTP_HOST`, `SMTP_PORT`, `SMTP_USER`, `SMTP_PASS`, `CONTACT_EMAIL`, `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, `TURNSTILE_SECRET_KEY`.

@@ -3,7 +3,7 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowUpRight, ArrowUp, Github, Linkedin, Facebook, MessageCircle, Mail, FileText } from 'lucide-react';
+import { ArrowUpRight, ArrowUp, Github, Linkedin, Facebook, MessageCircle, FileText } from 'lucide-react';
 import { useLanguage } from '@/lib/i18n';
 
 export default function Footer() {
@@ -37,8 +37,8 @@ export default function Footer() {
 
             <p className="text-text-secondary text-xs sm:text-sm leading-relaxed max-w-sm mb-6">
               {language === 'bn'
-                ? 'প্রোডাকশন SaaS, ব্লকচেইন সিস্টেম, একাডেমিক প্রজেক্ট এবং Linux/DevOps ইনফ্রাস্ট্রাকচার ম্যানেজমেন্টে বিশ্বস্ত। আইডিয়াকে বাস্তবে রূপ দেওয়ার টেকনিক্যাল পার্টনার।'
-                : 'Full-stack developer & Linux/DevOps engineer. Building production SaaS, blockchain systems, academic projects, and managing VPS infrastructure. CSE graduate from Sylhet Engineering College.'}
+                ? 'ওয়েব অ্যাপ, ব্লকচেইন সিস্টেম এবং ক্লাউড ডিপ্লয়মেন্ট নিয়ে কাজ করি। সিলেট ইঞ্জিনিয়ারিং কলেজের CSE গ্র্যাজুয়েট।'
+                : 'Full-stack developer & CSE graduate from Sylhet Engineering College. Building fast web apps, AI tools, and reliable backend systems.'}
             </p>
 
             <div className="flex items-center gap-2">
@@ -114,7 +114,7 @@ export default function Footer() {
               </li>
               <li className="pt-1">
                 <a
-                  href="/omar_cv (4).pdf"
+                  href="/omar-faruk-cv.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-accent hover:text-accent-hover transition-colors inline-flex items-center gap-1.5 font-medium"

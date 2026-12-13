@@ -1,7 +1,7 @@
 'use client';
 
 import { motion } from 'motion/react';
-import { GraduationCap, Code2, Rocket, ArrowRight, ShieldCheck, Tag } from 'lucide-react';
+import { GraduationCap, Code2, Rocket, ArrowRight, Tag } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import { useLanguage } from '@/lib/i18n';
 

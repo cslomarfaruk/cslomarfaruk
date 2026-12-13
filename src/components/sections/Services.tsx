@@ -47,18 +47,18 @@ export default function Services() {
   const TRUST_SIGNALS = [
     {
       icon: ShieldCheck,
-      title: language === 'bn' ? 'নিরাপদ ও নির্ভরযোগ্য' : 'Secure & Reliable',
-      desc: language === 'bn' ? 'আধুনিক নিরাপত্তা ও এনক্রিপশন প্র্যাকটিস' : 'Modern security standards & encrypted APIs'
+      title: language === 'bn' ? 'শুরু থেকেই নিরাপদ' : 'Secure by default',
+      desc: language === 'bn' ? 'সঠিক ভ্যালিডেশন ও এনক্রিপ্টেড API' : 'Proper validation, rate limits, and clean auth'
     },
     {
       icon: Clock,
-      title: language === 'bn' ? 'স্পষ্ট সময়সীমা' : 'Clear Timelines',
-      desc: language === 'bn' ? 'নিয়মিত প্রোগ্রেস আপডেট ও অন-টাইম ডেলিভারি' : 'Regular progress demos & on-time delivery'
+      title: language === 'bn' ? 'স্পষ্ট সময়সীমা' : 'Clear timelines',
+      desc: language === 'bn' ? 'নিয়মিত প্রিভিউ ও সময়মতো ডেলিভারি' : 'Regular previews and on-time delivery'
     },
     {
       icon: CheckCircle2,
-      title: language === 'bn' ? 'প্রোডাকশন-রেডি' : 'Production-Ready',
-      desc: language === 'bn' ? 'বাস্তব ক্লাউড সার্ভারে টেস্ট করা নির্ভরযোগ্য আর্কিটেকচার' : 'Battle-tested on Linux VPS & modern cloud stacks'
+      title: language === 'bn' ? 'বাস্তব প্রজেক্টে পরীক্ষিত' : 'Tested in production',
+      desc: language === 'bn' ? 'লাইভ সার্ভার ও আসল ট্রাফিকে প্রমাণিত' : 'Proven on live apps and cloud hosting'
     },
   ];
 
@@ -147,7 +147,7 @@ export default function Services() {
         className="rounded-2xl border border-border bg-surface-subtle p-6 sm:p-8"
       >
         <div className="text-xs font-bold uppercase tracking-wider text-text-muted mb-4">
-          {language === 'bn' ? 'কাজের নীতিমালা ও বিশ্বস্ততা' : 'Engineered for Reliability'}
+          {language === 'bn' ? 'কাজের ধরন' : 'How I Work'}
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">

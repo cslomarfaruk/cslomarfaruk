@@ -166,7 +166,7 @@ export default function Education() {
                 <ArrowUpRight className="w-3.5 h-3.5" />
               </Link>
               <a
-                href="/certichain/Thesis books.pdf"
+                href="/certichain/CertiChain_Thesis_Report.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-secondary text-xs py-2 px-3 rounded-xl inline-flex items-center gap-1.5"

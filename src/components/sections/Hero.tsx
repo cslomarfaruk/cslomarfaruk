@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { memo } from 'react';
 import { motion } from 'motion/react';
-import { ArrowRight, Terminal, Sparkles, CheckCircle, FileText, ArrowUpRight } from 'lucide-react';
+import { ArrowRight, Terminal, Sparkles, FileText, ArrowUpRight } from 'lucide-react';
 import { cn } from '@/src/lib/utils';
 import photo from '../../dp-new.jpg';
 import { useLanguage } from '@/lib/i18n';
@@ -81,7 +81,7 @@ export default function Hero() {
               <span>{t.hero.cta_portfolio}</span>
             </Link>
             <a
-              href="/omar_cv (7).pdf"
+              href="/omar-faruk-cv.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary w-full sm:w-auto inline-flex items-center justify-center gap-2 group"
@@ -138,7 +138,7 @@ export default function Hero() {
                     Omar Faruk
                   </span>
                   <span className="text-xs font-semibold text-text-primary">
-                    Full-Stack Dev & DevOps
+                    Full-Stack Developer
                   </span>
                 </div>
               </div>
