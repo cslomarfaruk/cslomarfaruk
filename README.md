@@ -1,56 +1,50 @@
-<div align="center">
-
 # Omar Faruk
 
-**Full-Stack Developer | DevOps, Linux, Docker, CI/CD**
+I am a full stack developer from Sylhet, Bangladesh. I also work with Linux, Docker and CI/CD.
 
-Sylhet, Bangladesh · B.Sc. in CSE
+I have 3+ years of experience. I work solo on most projects. I do the frontend, backend, database and deployment myself.
 
-[Portfolio](https://devcsl.tech) · [LinkedIn](https://www.linkedin.com/in/csl-omarfaruk/) · [Email](mailto:cslomarfaruk@gmail.com)
+[Portfolio](https://devcsl.tech) | [LinkedIn](https://www.linkedin.com/in/csl-omarfaruk/) | [Email](mailto:cslomarfaruk@gmail.com)
 
-</div>
+## My work
 
----
+- **SEC Admission Portal.** Admission system for Sylhet Engineering College. Students can apply, pay, download admit cards and check seat plans. Next.js, MySQL, Docker. [Live](https://admission.sec.ac.bd) | [Case study](https://github.com/cslomarfaruk/sec-admission)
+- **Impex Eco Tech.** Company website in English and Bangla. It has products from 8 sectors. I am also building their management system. Next.js, TypeScript. [Live](https://www.impexecotech.com) | [Case study](https://github.com/cslomarfaruk/impex-ecotech-case-study)
+- **Greenway Academy.** I am building a new website for this academy. Their current site is still live. Next.js, TypeScript. [Live](https://greenway-academy.com) | [Case study](https://github.com/cslomarfaruk/greenway-academy-case-study)
+- **DNA Health.** Hospital pharmacy cold chain dispatch. Orders and delivery tracking. React, TypeScript, PostgreSQL, Docker. [Code](https://github.com/cslomarfaruk/dna-health-coldchain)
+- **ManageMed.** Clinic directory and healthcare site for Bangladesh. Next.js, TypeScript. [Code](https://github.com/cslomarfaruk/medicare-bd)
+- **Hive.** Social app with feed, chat and games. React, TypeScript, Firebase. [Live](https://hive.devcsl.tech) | [Code](https://github.com/cslomarfaruk/hive-network)
+- **CertiChain.** Digital certificates with QR verification. Next.js, TypeScript, PostgreSQL. [Live](https://certichain.devcsl.tech)
+- **Detect Vehicle AI.** Vehicle detection and Bangladeshi number plate reading. FastAPI, YOLOv8, PaddleOCR, Next.js. [Mobile app](https://github.com/cslomarfaruk/vehicle-detection-mobile-app-)
 
-### What I Build
+## Client work
 
-I build software that has to work when it actually matters — university admission portals, bilingual corporate platforms, and internal tools businesses run on. For 3+ years I have worked solo end to end: product decisions, frontend, backend, database, Linux deployment, and support after launch.
+Some of my client code is private. I cannot share that code here.
 
-### Highlighted Projects
+So I made public case study repos for SEC, Impex Eco Tech and Greenway Academy. The pinned repos on my profile are these case studies and my public projects.
 
-| Project | What it is | Stack | Links |
-|---|---|---|---|
-| **SEC Admission Portal** | Production admission system for Sylhet Engineering College — applications, payments, admit cards, seat planning | Next.js, MySQL, Prisma, Docker, Cloudflare | [Live](https://admission.sec.ac.bd) · [Case study](https://github.com/cslomarfaruk/sec-admission) |
-| **Impex Eco Tech** | Live bilingual (English/বাংলা) industrial catalog across 8 sectors, with a custom ERP in development | Next.js, TypeScript, Tailwind CSS | [Live](https://www.impexecotech.com) · [Case study](https://github.com/cslomarfaruk/impex-ecotech-case-study) |
-| **Greenway Academy** | New academy platform in development; current site remains live | Next.js, TypeScript, Tailwind CSS | [Live](https://greenway-academy.com) · [Case study](https://github.com/cslomarfaruk/greenway-academy-case-study) |
-| **DNA Health** | Hospital pharmacy cold-chain dispatch platform | React, TypeScript, PostgreSQL, Docker | [Code](https://github.com/cslomarfaruk/dna-health-coldchain) |
-| **ManageMed** | Healthcare platform and Bangladesh clinic directory | Next.js, TypeScript, shadcn/ui | [Code](https://github.com/cslomarfaruk/medicare-bd) |
-| **Hive** | Real-time social platform with feed, group chat, and multiplayer games | React, TypeScript, Firebase, Tailwind CSS | [Live](https://hive.devcsl.tech) · [Code](https://github.com/cslomarfaruk/hive-network) |
-| **CertiChain** | Verifiable digital certificate platform with QR verification | Next.js, TypeScript, PostgreSQL | [Live](https://certichain.devcsl.tech) |
-| **Detect Vehicle AI** | Vehicle detection and Bangladeshi license plate reading | FastAPI, YOLOv8, PaddleOCR, Next.js | [Public mobile app](https://github.com/cslomarfaruk/vehicle-detection-mobile-app-) |
+If you want to know more about a private project, just ask me.
 
-### Selected Client Work — Private Codebases
+## Tools I use
 
-Several client projects live in private repositories, so the pinned repositories on this profile are public case studies and showcase projects instead of client source code:
+Frontend: React, Next.js, TypeScript, Tailwind CSS
 
-- **Sylhet Engineering College** — admission portal in production; public case study: [sec-admission](https://github.com/cslomarfaruk/sec-admission)
-- **Impex Eco Tech** — corporate catalog and management/ERP system; public case study: [impex-ecotech-case-study](https://github.com/cslomarfaruk/impex-ecotech-case-study)
-- **Greenway Academy** — new platform in development; public case study: [greenway-academy-case-study](https://github.com/cslomarfaruk/greenway-academy-case-study)
+Backend: Node.js, NestJS, Express, FastAPI
 
-Architecture and delivery details for private client work are available on request.
+Database: PostgreSQL, MySQL, MongoDB, Prisma, Firebase
 
-### Core Stack
+DevOps: Linux, Docker, Traefik, Nginx, GitHub Actions, Cloudflare
 
-**Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui  
-**Backend:** Node.js, NestJS, Express, FastAPI, REST APIs  
-**Data:** PostgreSQL, MySQL, MongoDB, Prisma, Firebase  
-**DevOps:** Linux, Docker, Traefik, Nginx, GitHub Actions, Cloudflare
+## Now
 
-### Right Now
+I am building the Greenway Academy site and the Impex Eco Tech management system.
 
-- Building the Greenway Academy platform and the Impex Eco Tech ERP
-- Open to full-stack / DevOps roles and client projects — on-site, hybrid, or remote
+I am open to full time roles and client work. On site, hybrid or remote.
 
-### Contact
+## Contact
 
-Email: [cslomarfaruk@gmail.com](mailto:cslomarfaruk@gmail.com) · Portfolio: [devcsl.tech](https://devcsl.tech) · LinkedIn: [csl-omarfaruk](https://www.linkedin.com/in/csl-omarfaruk/)
+Email: cslomarfaruk@gmail.com
+
+Portfolio: [devcsl.tech](https://devcsl.tech)
+
+LinkedIn: [csl-omarfaruk](https://www.linkedin.com/in/csl-omarfaruk/)
