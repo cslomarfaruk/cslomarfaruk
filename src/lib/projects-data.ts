@@ -32,7 +32,7 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    slug: 'impex-management-system', title: 'Impex Eco Tech Management System', niche: 'Company Management System', impact: 'One system for purchasing, stock, factory, sales, accounts and staff.', period: 'Client Project', description: 'I built a management system for Impex Eco Tech. It is a big system. Purchasing, inventory, manufacturing, sales, accounting, employees and payroll are all in one place. Many people use it, so it has roles and access control. There are 9 roles. Each role has its own permissions by module. Admin can edit permissions, see audit logs and active sessions, and approve high value orders. Demo: https://ecotechmanagement-gamma.vercel.app User: admin Password: admin123', role: 'I built the full system alone. Frontend, backend, database and deployment.', highlights: ['Purchasing, inventory, manufacturing, sales, accounting and payroll in one system', '9 roles with access control by module', 'Approvals, audit logs and active session control', 'Live demo with public demo login: admin / admin123'], tags: ['Next.js', 'TypeScript', 'ERP', 'RBAC', 'Docker'], links: { live: 'https://ecotechmanagement-gamma.vercel.app', github: 'https://github.com/cslomarfaruk/impex-ecotech-case-study' }, image: '/impexecotech.com/hero_section.png', gallery: [{ url: '/impexecotech.com/hero_section.png', description: 'Impex Eco Tech management system. Demo login is in the project text.' }] }, { slug: 'sec-admission-portal',
+    slug: 'impex-management-system', title: 'Impex Eco Tech Management System', niche: 'Company Management System', impact: 'One system for purchasing, stock, factory, sales, accounts and staff.', period: 'Client Project', description: 'I built a management system for Impex Eco Tech. It is a big system. Purchasing, inventory, manufacturing, sales, accounting, employees and payroll are all in one place. Many people use it, so it has roles and access control. There are 9 roles. Each role has its own permissions by module. Admin can edit permissions, see audit logs and active sessions, and approve high value orders. Demo: https://ecotechmanagement-gamma.vercel.app User: admin Password: admin123', role: 'I built the full system alone. Frontend, backend, database and deployment.', highlights: ['Purchasing, inventory, manufacturing, sales, accounting and payroll in one system', '9 roles with access control by module', 'Approvals, audit logs and active session control', 'Live demo with public demo login: admin / admin123'], tags: ['Next.js', 'TypeScript', 'ERP', 'RBAC', 'Docker'], links: { live: 'https://ecotechmanagement-gamma.vercel.app', github: 'https://github.com/cslomarfaruk/impex-ecotech-case-study' }, image: '/logo.png', gallery: [] }, { slug: 'sec-admission-portal',
     title: 'SEC Admission Portal',
     niche: 'University Admission System',
     impact: 'Live in production since 2024 for Sylhet Engineering College.',
@@ -82,15 +82,15 @@ export const PROJECTS: Project[] = [
     impact: 'Live bilingual catalog across 8 sectors, with custom ERP software in development.',
     period: 'Live & Ongoing ERP',
     description:
-      'Official website for Impex Eco Tech Limited with an English/Bengali product catalog across 8 industrial sectors, quote requests, and ongoing custom ERP software.',
-    role: 'Built and launched the live site (www.impexecotech.com) and currently developing the company ERP for inventory, orders, and internal workflows on Linux VPS.',
+      'Company website for Impex Eco Tech. Product catalog in English and Bangla across 8 sectors. Customers can see products and ask for a quote.',
+    role: 'I built the company website and product catalog. I also handle deployment and updates.',
     highlights: [
       'Bilingual English and Bengali product catalog across 8 sectors',
       'Product detail pages with image galleries and WhatsApp/quote flows',
-      'Custom ERP modules for inventory and order tracking (in progress)',
+    
       'Hosted and managed on Linux VPS',
     ],
-    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'ERP', 'Linux VPS'],
+    
     links: { live: 'https://www.impexecotech.com', github: '#' },
     image: '/impexecotech.com/hero_section.png',
     gallery: [
@@ -348,3 +348,4 @@ export const PROJECTS: Project[] = [
     },
   },
 ];
+  
