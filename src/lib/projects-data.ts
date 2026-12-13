@@ -78,9 +78,9 @@ export const PROJECTS: Project[] = [
   {
     slug: 'impex-eco-tech',
     title: 'Impex Eco Tech',
-    niche: 'Corporate Catalog & ERP',
+    niche: 'Company Website and Product Catalog',
     impact: 'Live bilingual catalog across 8 sectors, with custom ERP software in development.',
-    period: 'Live & Ongoing ERP',
+    period: 'Live',
     description:
       'Company website for Impex Eco Tech. Product catalog in English and Bangla across 8 sectors. Customers can see products and ask for a quote.',
     role: 'I built the company website and product catalog. I also handle deployment and updates.',
@@ -91,7 +91,7 @@ export const PROJECTS: Project[] = [
       'Hosted and managed on Linux VPS',
     ],
     
-    links: { live: 'https://www.impexecotech.com', github: '#' },
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Bilingual', 'Catalog'], links: { live: 'https://www.impexecotech.com', github: '#' },
     image: '/impexecotech.com/hero_section.png',
     gallery: [
       { url: '/impexecotech.com/hero_section.png', description: 'Bilingual hero & sector overview' },
@@ -99,8 +99,8 @@ export const PROJECTS: Project[] = [
       { url: '/impexecotech.com/product_page.png', description: 'Product details & quote request' },
     ],
     bn: {
-      niche: 'কর্পোরেট ক্যাটালগ ও ERP',
-      period: 'লাইভ ও চলমান ERP',
+      niche: 'কোম্পানি ওয়েবসাইট ও পণ্য ক্যাটালগ',
+      period: 'লাইভ',
       impact: '৮টি ইন্ডাস্ট্রিয়াল সেক্টরের দ্বিভাষিক ক্যাটালগ ও চলমান কাস্টম ERP সফটওয়্যার।',
       description:
         'Impex Eco Tech Limited-এর অফিশিয়াল ওয়েবসাইট — ৮টি সেক্টরের ইংরেজি/বাংলা পণ্যের ক্যাটালগ, কোটেশন রিকোয়েস্ট এবং চলমান কাস্টম ERP সফটওয়্যার।',
@@ -108,7 +108,7 @@ export const PROJECTS: Project[] = [
       highlights: [
         '৮টি সেক্টরে ইংরেজি ও বাংলা পণ্যের ক্যাটালগ',
         'ছবি গ্যালারি ও WhatsApp/কোটেশন রিকোয়েস্ট সুবিধা',
-        'ইনভেন্টরি ও অর্ডার ট্র্যাকিংয়ের জন্য কাস্টম ERP মডিউল (চলমান)',
+        'মোবাইলে ভালোভাবে চলে এমন পেজ',
         'Linux VPS সার্ভারে হোস্টেড ও পরিচালিত',
       ],
     },
