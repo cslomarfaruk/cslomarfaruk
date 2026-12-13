@@ -76,6 +76,31 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
+    slug: 'greenway-academy',
+    title: 'Greenway Academy',
+    niche: 'Education Platform',
+    impact: 'Live education platform with Qualifi UK diploma pathways and online student applications.',
+    period: 'Live & Ongoing',
+    description:
+      'Web platform for Greenway Academy in Sylhet featuring Qualifi UK diploma pathways, course pages, online student applications, and inquiry workflows.',
+    role: 'Designing, building, and maintaining the live website (greenway-academy.com) with course pathways, application forms, dark/light mode, and ongoing feature updates.',
+    highlights: [
+      'Qualifi UK Level 3–7 diploma and university progression pages',
+      'Online student application and general inquiry forms with programme selection',
+      'Light and dark theme support with WhatsApp quick contact',
+      'Ongoing updates for intakes, courses, and campus announcements',
+    ],
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Responsive UI'],
+    links: { live: 'https://greenway-academy.com', github: '#' },
+    image: '/greenway-academy.com/hero_section.png',
+    gallery: [
+      { url: '/greenway-academy.com/hero_section.png', description: 'Homepage hero & Qualifi pathways' },
+      { url: '/greenway-academy.com/qualifi.png', description: 'Qualifi UK diploma progression page' },
+      { url: '/greenway-academy.com/faculty.png', description: 'Founder message & academy overview' },
+      { url: '/greenway-academy.com/contact_page.png', description: 'Online application & campus map' },
+    ],
+  },
+  {
     slug: 'hive-social-media',
     title: 'Hive Social Media',
     niche: 'Real-Time Social App',
