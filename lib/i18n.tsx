@@ -27,6 +27,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       setLanguageState(urlLang);
       localStorage.setItem('app_lang', urlLang);
       document.documentElement.lang = urlLang;
+      document.title =
+        urlLang === 'bn'
+          ? 'ওমর ফারুক — ফুল-স্ট্যাক ডেভেলপার | DEV.CSL'
+          : 'Omar Faruk — Full-Stack Software & DevOps Engineer | DEV.CSL';
       return;
     }
 
@@ -52,6 +56,10 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
     setLanguageState(lang);
     localStorage.setItem('app_lang', lang);
     document.documentElement.lang = lang;
+    document.title =
+      lang === 'bn'
+        ? 'ওমর ফারুক — ফুল-স্ট্যাক ডেভেলপার | DEV.CSL'
+        : 'Omar Faruk — Full-Stack Software & DevOps Engineer | DEV.CSL';
     
     // Update URL silently
     const url = new URL(window.location.href);

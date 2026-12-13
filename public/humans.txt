@@ -1,6 +1,6 @@
 /* TEAM */
 Lead Engineer: Omar Faruk (cslomarfaruk)
-Contact: omar@devcsl.tech
+Contact: cslomarfaruk@gmail.com
 Twitter: @cslomarfaruk
 GitHub: https://github.com/cslomarfaruk
 LinkedIn: https://www.linkedin.com/in/csl-omarfaruk/

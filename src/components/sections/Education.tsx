@@ -97,9 +97,11 @@ export default function Education() {
             <div>
               <div className="flex items-center justify-between gap-2 mb-2.5">
                 <span className="text-xs font-mono uppercase tracking-wider text-accent">
-                  Capstone Thesis
+                  {language === 'bn' ? 'ক্যাপস্টোন থিসিস' : 'Capstone Thesis'}
                 </span>
-                <span className="text-xs text-text-muted font-mono">2026</span>
+                <span className="text-xs text-text-muted font-mono">
+                  {language === 'bn' ? '২০২৬' : '2026'}
+                </span>
               </div>
 
               <h4 className="text-base sm:text-lg font-semibold text-text-primary mb-2">

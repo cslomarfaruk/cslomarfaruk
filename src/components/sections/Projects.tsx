@@ -64,8 +64,12 @@ export default function Projects() {
             <div className="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3 text-xs font-mono">
-                  <span className="text-accent">{featured.niche}</span>
-                  <span className="text-text-muted">{featured.period}</span>
+                  <span className="text-accent">
+                    {language === 'bn' && featured.bn ? featured.bn.niche : featured.niche}
+                  </span>
+                  <span className="text-text-muted">
+                    {language === 'bn' && featured.bn ? featured.bn.period : featured.period}
+                  </span>
                 </div>
 
                 <h3 className="text-xl sm:text-2xl font-semibold text-text-primary mb-3 group-hover:text-accent transition-colors flex items-center justify-between">
@@ -74,7 +78,7 @@ export default function Projects() {
                 </h3>
 
                 <p className="text-text-secondary text-sm leading-relaxed mb-6 line-clamp-3">
-                  {featured.description}
+                  {language === 'bn' && featured.bn ? featured.bn.description : featured.description}
                 </p>
               </div>
 
@@ -88,7 +92,7 @@ export default function Projects() {
                 </div>
 
                 <div className="pt-4 border-t border-border text-xs text-text-secondary">
-                  {featured.impact}
+                  {language === 'bn' && featured.bn ? featured.bn.impact : featured.impact}
                 </div>
               </div>
             </div>
@@ -122,8 +126,12 @@ export default function Projects() {
               <div className="p-5 flex flex-col flex-1 justify-between">
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-2 text-[11px] font-mono">
-                    <span className="text-accent">{project.niche}</span>
-                    <span className="text-text-muted">{project.period}</span>
+                    <span className="text-accent">
+                      {language === 'bn' && project.bn ? project.bn.niche : project.niche}
+                    </span>
+                    <span className="text-text-muted">
+                      {language === 'bn' && project.bn ? project.bn.period : project.period}
+                    </span>
                   </div>
 
                   <h3 className="text-base sm:text-lg font-semibold text-text-primary mb-2 group-hover:text-accent transition-colors flex items-center justify-between gap-2">
@@ -132,7 +140,7 @@ export default function Projects() {
                   </h3>
 
                   <p className="text-text-secondary text-sm leading-relaxed mb-4 line-clamp-2">
-                    {project.description}
+                    {language === 'bn' && project.bn ? project.bn.description : project.description}
                   </p>
                 </div>
 

@@ -132,7 +132,7 @@ export async function POST(req: Request) {
       console.error('SMTP credentials are not configured.');
       if (process.env.NODE_ENV === 'production') {
         return NextResponse.json(
-          { error: 'Email service is temporarily unavailable. Please reach out directly via WhatsApp or omar@devcsl.tech.' },
+          { error: 'Email service is temporarily unavailable. Please reach out directly via WhatsApp or cslomarfaruk@gmail.com.' },
           { status: 503, headers: noStoreHeaders }
         );
       }
@@ -187,7 +187,7 @@ export async function POST(req: Request) {
   } catch (error) {
     console.error('Failed to process contact form:', error);
     return NextResponse.json(
-      { error: 'Unable to send message right now. Please try WhatsApp or omar@devcsl.tech.' },
+      { error: 'Unable to send message right now. Please try WhatsApp or cslomarfaruk@gmail.com.' },
       { status: 500, headers: noStoreHeaders }
     );
   }

@@ -122,14 +122,14 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="font-medium text-text-primary hover:text-accent transition-colors inline-flex items-center gap-1"
               >
-                <span>+880 1839 467728</span>
+                <span>+880 1839-467728</span>
                 <ArrowUpRight className="w-3.5 h-3.5 text-text-muted" />
               </a>
               <a
-                href="mailto:omar@devcsl.tech"
+                href="mailto:cslomarfaruk@gmail.com"
                 className="text-text-secondary hover:text-text-primary transition-colors"
               >
-                omar@devcsl.tech
+                cslomarfaruk@gmail.com
               </a>
               <span className="text-xs text-text-muted">
                 Sylhet / Dhaka, Bangladesh (UTC+6)

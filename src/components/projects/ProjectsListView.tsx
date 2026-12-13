@@ -14,15 +14,17 @@ export default function ProjectsListView() {
     <main className="min-h-screen pt-28 pb-20 px-4 sm:px-6">
       <div className="max-w-5xl mx-auto">
         <div className="mb-12 sm:mb-14">
-          <Link
-            href="/"
-            className="inline-flex items-center gap-2 text-xs font-medium text-text-muted hover:text-text-primary transition-colors mb-6 group"
-          >
-            <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" />
-            <span>{language === 'bn' ? 'হোম পেজে ফিরে যান' : 'Back to Home'}</span>
-          </Link>
+          <div className="mb-6">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-2 text-xs font-medium text-text-muted hover:text-text-primary transition-colors group"
+            >
+              <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-0.5" />
+              <span>{language === 'bn' ? 'হোম পেজে ফিরে যান' : 'Back to Home'}</span>
+            </Link>
+          </div>
 
-          <span className="eyebrow-label mb-3">
+          <span className="eyebrow-label block mb-3">
             {language === 'bn' ? 'সব প্রজেক্ট' : 'Portfolio'}
           </span>
 
@@ -96,8 +98,12 @@ function ProjectDetailedCard({
         >
           <div>
             <div className="flex items-center justify-between gap-2 mb-2.5 text-xs font-mono">
-              <span className="text-accent">{project.niche}</span>
-              <span className="text-text-muted">{project.period}</span>
+              <span className="text-accent">
+                {language === 'bn' && project.bn ? project.bn.niche : project.niche}
+              </span>
+              <span className="text-text-muted">
+                {language === 'bn' && project.bn ? project.bn.period : project.period}
+              </span>
             </div>
 
             <h2 className="text-xl sm:text-2xl font-semibold text-text-primary mb-3">
@@ -107,7 +113,7 @@ function ProjectDetailedCard({
             </h2>
 
             <p className="text-text-secondary text-sm leading-relaxed mb-5">
-              {project.description}
+              {language === 'bn' && project.bn ? project.bn.description : project.description}
             </p>
 
             <div className="flex flex-wrap gap-1.5 mb-6">

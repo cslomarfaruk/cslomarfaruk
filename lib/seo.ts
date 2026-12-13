@@ -83,7 +83,7 @@ function professionalServiceSchema() {
       caption: "DEV.CSL Logo",
     },
     image: `${SITE_URL}/logo.png`,
-    email: "omar@devcsl.tech",
+    email: "cslomarfaruk@gmail.com",
     telephone: "+8801839467728",
     description:
       "DEV.CSL is the software engineering studio of Omar Faruk — delivering production SaaS platforms, institutional portals, AI/computer vision systems, and resilient cloud infrastructure for startups and organizations worldwide.",

@@ -113,7 +113,7 @@ export default function Hero() {
 const HeroStat = memo(function HeroStat({ value, label }: { value: string; label: string }) {
   return (
     <div className="flex flex-col">
-      <span className="text-xl sm:text-2xl font-semibold tracking-tight text-text-primary">
+      <span className="text-lg sm:text-xl font-semibold tracking-tight text-text-primary leading-snug">
         {value}
       </span>
       <span className="text-xs text-text-muted mt-0.5">{label}</span>

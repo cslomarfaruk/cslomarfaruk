@@ -3,6 +3,15 @@ export interface ProjectImage {
   description: string;
 }
 
+export interface ProjectTranslation {
+  niche: string;
+  period: string;
+  impact: string;
+  description: string;
+  role: string;
+  highlights: string[];
+}
+
 export interface Project {
   slug: string;
   title: string;
@@ -18,6 +27,7 @@ export interface Project {
   gallery: ProjectImage[];
   team_members?: string[];
   reportUrl?: string;
+  bn?: ProjectTranslation;
 }
 
 export const PROJECTS: Project[] = [
@@ -25,11 +35,11 @@ export const PROJECTS: Project[] = [
     slug: 'sec-admission-portal',
     title: 'SEC Admission Portal',
     niche: 'University Admission System',
-    impact: 'Maintained across 2 admission cycles with zero downtime.',
-    period: 'Live Production',
+    impact: 'Live in production since 2024 for Sylhet Engineering College.',
+    period: 'Live since 2024',
     description:
       'Undergraduate admission platform for Sylhet Engineering College handling applications, OTP verification, SSLCommerz payments, admit cards, and exam seat planning.',
-    role: 'Designed the UI in Figma and built the full Next.js, MySQL/Prisma, and Docker CI/CD stack. Managed security and production uptime across two admission cycles.',
+    role: 'Designed the UI in Figma and built the full Next.js, MySQL/Prisma, and Docker CI/CD stack. Managed security and production uptime since 2024.',
     highlights: [
       'Multi-step application with SMS/Email OTP and Cloudflare Turnstile',
       'SSLCommerz payment integration with idempotent webhooks',
@@ -39,7 +49,7 @@ export const PROJECTS: Project[] = [
     tags: ['Next.js', 'TypeScript', 'MySQL', 'Prisma', 'SSLCommerz', 'Docker'],
     links: {
       live: 'https://admission.sec.ac.bd/',
-      github: 'https://github.com/cslomarfaruk/admission.sec.ac.bd',
+      github: '#',
     },
     image: '/admission.sec.ac.bd/LandingPage.png',
     gallery: [
@@ -50,6 +60,20 @@ export const PROJECTS: Project[] = [
       { url: '/admission.sec.ac.bd/student-issues.png', description: 'Student support tickets' },
       { url: '/admission.sec.ac.bd/ip-tracker.png', description: 'IP tracking & bot protection' },
     ],
+    bn: {
+      niche: 'বিশ্ববিদ্যালয় ভর্তি সিস্টেম',
+      period: '২০২৪ থেকে লাইভ',
+      impact: '২০২৪ সাল থেকে সিলেট ইঞ্জিনিয়ারিং কলেজে লাইভ চলছে।',
+      description:
+        'সিলেট ইঞ্জিনিয়ারিং কলেজের স্নাতক ভর্তি প্ল্যাটফর্ম — আবেদন, OTP ভেরিফিকেশন, SSLCommerz পেমেন্ট, অ্যাডমিট কার্ড এবং পরীক্ষার আসন বিন্যাস।',
+      role: 'Figma-তে ডিজাইন থেকে শুরু করে Next.js, MySQL/Prisma এবং Docker CI/CD সহ পুরো সিস্টেম তৈরি ও ২০২৪ থেকে রক্ষণাবেক্ষণ করছি।',
+      highlights: [
+        'SMS/ইমেইল OTP এবং Cloudflare Turnstile সহ আবেদন ফর্ম',
+        'SSLCommerz পেমেন্ট গেটওয়ে এবং নিরাপদ ওয়েবকুক',
+        '2FA, IP ট্র্যাকিং এবং বাল্ক SMS সহ রোল-বেজড অ্যাডমিন প্যানেল',
+        'স্বয়ংক্রিয় রোল নম্বর ও ZIP সিট-প্ল্যান তৈরি',
+      ],
+    },
   },
   {
     slug: 'impex-eco-tech',
@@ -74,6 +98,20 @@ export const PROJECTS: Project[] = [
       { url: '/impexecotech.com/product_category.png', description: '8 industrial product categories' },
       { url: '/impexecotech.com/product_page.png', description: 'Product details & quote request' },
     ],
+    bn: {
+      niche: 'কর্পোরেট ক্যাটালগ ও ERP',
+      period: 'লাইভ ও চলমান ERP',
+      impact: '৮টি ইন্ডাস্ট্রিয়াল সেক্টরের দ্বিভাষিক ক্যাটালগ ও চলমান কাস্টম ERP সফটওয়্যার।',
+      description:
+        'Impex Eco Tech Limited-এর অফিশিয়াল ওয়েবসাইট — ৮টি সেক্টরের ইংরেজি/বাংলা পণ্যের ক্যাটালগ, কোটেশন রিকোয়েস্ট এবং চলমান কাস্টম ERP সফটওয়্যার।',
+      role: 'লাইভ সাইট (www.impexecotech.com) তৈরি করেছি এবং বর্তমানে Linux VPS-এ কোম্পানির ইনভেন্টরি ও অর্ডারের জন্য কাস্টম ERP তৈরি করছি।',
+      highlights: [
+        '৮টি সেক্টরে ইংরেজি ও বাংলা পণ্যের ক্যাটালগ',
+        'ছবি গ্যালারি ও WhatsApp/কোটেশন রিকোয়েস্ট সুবিধা',
+        'ইনভেন্টরি ও অর্ডার ট্র্যাকিংয়ের জন্য কাস্টম ERP মডিউল (চলমান)',
+        'Linux VPS সার্ভারে হোস্টেড ও পরিচালিত',
+      ],
+    },
   },
   {
     slug: 'greenway-academy',
@@ -99,6 +137,20 @@ export const PROJECTS: Project[] = [
       { url: '/greenway-academy.com/faculty.png', description: 'Founder message & academy overview' },
       { url: '/greenway-academy.com/contact_page.png', description: 'Online application & campus map' },
     ],
+    bn: {
+      niche: 'এডুকেশন প্ল্যাটফর্ম',
+      period: 'লাইভ ও চলমান',
+      impact: 'Qualifi UK ডিপ্লোমা পাথওয়ে ও অনলাইন ভর্তি আবেদনসহ লাইভ প্ল্যাটফর্ম।',
+      description:
+        'সিলেটের Greenway Academy-র ওয়েব প্ল্যাটফর্ম — Qualifi UK ডিপ্লোমা পাথওয়ে, কোর্স পেজ, অনলাইন ভর্তি আবেদন এবং যোগাযোগ ব্যবস্থা।',
+      role: 'লাইভ ওয়েবসাইট (greenway-academy.com) ডিজাইন, ডেভেলপমেন্ট এবং চলমান ফিচার আপডেটের কাজ করছি।',
+      highlights: [
+        'Qualifi UK লেভেল ৩–৭ ডিপ্লোমা ও ইউনিভার্সিটি প্রোগ্রেশন পেজ',
+        'প্রোগ্রাম বাছাইসহ অনলাইন আবেদন ও সাধারণ জিজ্ঞাসা ফর্ম',
+        'লাইট/ডার্ক থিম ও সরাসরি WhatsApp যোগাযোগ',
+        'ইনটেক ও কোর্স সংক্রান্ত নিয়মিত আপডেট',
+      ],
+    },
   },
   {
     slug: 'hive-social-media',
@@ -116,7 +168,7 @@ export const PROJECTS: Project[] = [
       'Built-in multiplayer Connect 4 and 9x9 Ultimate Tic-Tac-Toe',
     ],
     tags: ['React', 'TypeScript', 'Firebase', 'Tailwind CSS'],
-    links: { live: 'https://hive.devcsl.tech/', github: 'https://github.com/cslomarfaruk/hive' },
+    links: { live: 'https://hive.devcsl.tech/', github: '#' },
     image: '/hive/homepage-hive-with-all-the-public-post-and-all-menue-just-like-facebook.png',
     gallery: [
       { url: '/hive/hive-home.png', description: 'Main social feed' },
@@ -124,6 +176,20 @@ export const PROJECTS: Project[] = [
       { url: '/hive/hive-profile.png', description: 'User profile & timeline' },
       { url: '/hive/hive-games.png', description: 'Multiplayer games hub' },
     ],
+    bn: {
+      niche: 'রিয়েল-টাইম সোশ্যাল অ্যাপ',
+      period: 'লাইভ ডেমো',
+      impact: 'রিয়েল-টাইম চ্যাট, লাইভ ফিড এবং মাল্টিপ্লেয়ার গেম একই অ্যাপে।',
+      description:
+        'একটি রিয়েল-টাইম সোশ্যাল ওয়েব অ্যাপ — লাইভ পোস্ট, ফ্রেন্ড রিকোয়েস্ট, গ্রুপ চ্যাট এবং মাল্টিপ্লেয়ার Connect 4 ও 9x9 Tic-Tac-Toe গেম।',
+      role: 'রিয়েল-টাইম ফিড, ফ্রেন্ড সিস্টেম, Firebase সিকিউরিটি রুলস, ইনস্ট্যান্ট মেসেজিং এবং গেম সিঙ্ক তৈরি করেছি।',
+      highlights: [
+        'কমেন্ট, রিপ্লাই এবং লাইট/ডার্ক মোডসহ লাইভ পোস্ট ফিড',
+        'ফ্রেন্ড রিকোয়েস্ট, টাইমলাইন এবং গেস্ট ডেমো লগইন',
+        'রিয়েল-টাইম ১-অন-১ এবং গ্রুপ চ্যাট',
+        'মাল্টিপ্লেয়ার Connect 4 ও 9x9 Ultimate Tic-Tac-Toe',
+      ],
+    },
   },
   {
     slug: 'certichain',
@@ -151,6 +217,20 @@ export const PROJECTS: Project[] = [
       { url: '/certichain/face_verification_for_certificate_verification.png', description: 'Face verification step' },
       { url: '/certichain/stdent_dashboard(after_login).png', description: 'Student dashboard' },
     ],
+    bn: {
+      niche: 'ব্লকচেইন / ZK-Proofs',
+      period: 'থিসিস (২০২৬)',
+      impact: 'ফাইনাল ইয়ার থিসিস — জিরো-নলেজ প্রুফ ও ফেস রিকগনিশন দিয়ে সার্টিফিকেট ভেরিফিকেশন।',
+      description:
+        'ফাইনাল ইয়ার থিসিসের জন্য তৈরি ব্লকচেইন সার্টিফিকেট ভেরিফিকেশন প্ল্যাটফর্ম। শিক্ষার্থীর ব্যক্তিগত তথ্য গোপন রেখেই ZK-Proof এবং ফেস রিকগনিশনের মাধ্যমে সার্টিফিকেট যাচাই করা যায়।',
+      role: 'ওয়েব অ্যাপ, স্মার্ট কন্ট্র্যাক্ট ইন্টিগ্রেশন, ZK-Proof ফ্লো, ফেস ভেরিফিকেশন এবং ডিপ্লয়মেন্টের কাজ করেছি।',
+      highlights: [
+        'টেম্পার-প্রুফ ভেরিফিকেশনের জন্য অন-চেইন সার্টিফিকেট হ্যাশ',
+        'ব্যক্তিগত তথ্য প্রকাশ না করেই পাবলিক ZK-Proof যাচাই',
+        'সার্টিফিকেটধারীর পরিচয় নিশ্চিত করতে ফেস রিকগনিশন',
+        'ডাউনলোড লিমিট ও রিভোক রিকোয়েস্টসহ স্টুডেন্ট পোর্টাল',
+      ],
+    },
   },
   {
     slug: 'detect-vehicle-ai',
@@ -168,39 +248,27 @@ export const PROJECTS: Project[] = [
       'Containerized FastAPI + Next.js deployment',
     ],
     tags: ['Next.js', 'FastAPI', 'YOLOv8', 'ONNX', 'WebSockets', 'Docker'],
-    links: { live: 'https://vehicle.devcsl.tech', github: 'https://github.com/cslomarfaruk/detect-vehicle-ai' },
+    links: { live: 'https://vehicle.devcsl.tech', github: '#' },
     image: '/vehicle/landing-page.png',
     gallery: [
       { url: '/vehicle/vehicle-live.png', description: 'Live stream vehicle detection' },
       { url: '/vehicle/vehicle-upload.png', description: 'Static image detection' },
       { url: '/vehicle/vehicle-video.png', description: 'Annotated video processing' },
     ],
-  },
-  {
-    slug: 'managemed-v2',
-    title: 'ManageMed V2',
-    niche: 'Healthcare SaaS',
-    impact: 'Type-safe medical platform with scheduling and clinic discovery.',
-    period: 'In Progress',
-    description:
-      'A healthcare web app built to connect patients with clinics and doctors, featuring appointment booking, a Bangladesh clinic directory, and a clean mobile-first UI.',
-    role: 'Designed and built the Next.js frontend, clinic directory, and accessible UI components using shadcn/ui and Tailwind CSS.',
-    highlights: [
-      'Clinic and hospital directory across Bangladesh',
-      'Appointment scheduling and early-access demo booking',
-      'Accessible shadcn/ui component system in TypeScript',
-    ],
-    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'shadcn/ui'],
-    links: {
-      live: 'https://managemed.vercel.app/',
-      github: 'https://github.com/cslomarfaruk/medicare-bd',
+    bn: {
+      niche: 'কম্পিউটার ভিশন / AI',
+      period: 'লাইভ ডেমো',
+      impact: 'WebSocket-এর মাধ্যমে রিয়েল-টাইমে ১১+ ধরনের যানবাহন শনাক্তকরণ।',
+      description:
+        'একটি কম্পিউটার ভিশন ওয়েব অ্যাপ যা লাইভ ক্যামেরা, ছবি এবং ভিডিও থেকে যানবাহন শনাক্ত করে এবং গতি অনুমান করে।',
+      role: 'FastAPI + YOLOv8/ONNX ব্যাকএন্ড, Next.js WebSocket ফ্রন্টএন্ড এবং Docker ডিপ্লয়মেন্ট তৈরি করেছি।',
+      highlights: [
+        'WebSocket-এর মাধ্যমে লাইভ ওয়েবক্যাম ও স্ক্রিন-শেয়ার ডিটেকশন',
+        '১১+ ধরনের যানবাহনের জন্য YOLOv8 ONNX অপ্টিমাইজেশন',
+        'ছবি লেবেলিং এবং প্রসেস করা ভিডিও ডাউনলোডের সুবিধা',
+        'কন্টেইনারাইজড FastAPI + Next.js ডিপ্লয়মেন্ট',
+      ],
     },
-    image: '/managemed/managemed-landing-page.png',
-    gallery: [
-      { url: '/managemed/one-platform-for-every-workflow.png', description: 'Clinic & patient workflows' },
-      { url: '/managemed/Where clinics in Bangladesh.png', description: 'Bangladesh clinic directory' },
-      { url: '/managemed/pricing-section.png', description: 'Clinic pricing plans' },
-    ],
   },
   {
     slug: 'ultimate-ttt',
@@ -226,5 +294,57 @@ export const PROJECTS: Project[] = [
       { url: '/uttt/tik-tac-toe-game-page.png', description: '9x9 gameplay board' },
       { url: '/uttt/ttt-game-settings-page.png', description: 'Game mode & AI settings' },
     ],
+    bn: {
+      niche: 'ব্রাউজার গেম / AI',
+      period: 'সম্পন্ন',
+      impact: 'নেস্টেড 9x9 বোর্ড লজিক এবং স্মার্ট AI প্রতিপক্ষ।',
+      description:
+        'Tic-Tac-Toe-এর একটি কৌশলগত 9x9 সংস্করণ, যেখানে ছোট বোর্ড জিতে বড় বোর্ড জিততে হয়। লোকাল ২-প্লেয়ার এবং AI মোড রয়েছে।',
+      role: '9x9 রিকার্সিভ বোর্ড লজিক, বৈধ চাল হাইলাইটিং, AI প্রতিপক্ষ এবং রেসপনসিভ UI তৈরি করেছি।',
+      highlights: [
+        'বৈধ চাল হাইলাইটিংসহ নেস্টেড 9x9 গ্রিড নিয়ম',
+        'AI প্রতিপক্ষ এবং লোকাল ২-প্লেয়ার মোড',
+        'কাস্টম গেম সেটিংস ও স্কোর ট্র্যাকিং',
+      ],
+    },
+  },
+  {
+    slug: 'managemed-v2',
+    title: 'ManageMed V2',
+    niche: 'Healthcare SaaS (Prototype)',
+    impact: 'In-progress healthcare UI with scheduling and clinic discovery.',
+    period: 'In Progress',
+    description:
+      'An in-progress healthcare web app designed to connect patients with clinics and doctors, featuring appointment booking and a Bangladesh clinic directory.',
+    role: 'Designed and built the Next.js frontend, clinic directory, and accessible UI components using shadcn/ui and Tailwind CSS.',
+    highlights: [
+      'Clinic and hospital directory across Bangladesh',
+      'Appointment scheduling and early-access demo booking',
+      'Accessible shadcn/ui component system in TypeScript',
+    ],
+    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'shadcn/ui'],
+    links: {
+      live: 'https://managemed.vercel.app/',
+      github: 'https://github.com/cslomarfaruk/medicare-bd',
+    },
+    image: '/managemed/managemed-landing-page.png',
+    gallery: [
+      { url: '/managemed/one-platform-for-every-workflow.png', description: 'Clinic & patient workflows' },
+      { url: '/managemed/Where clinics in Bangladesh.png', description: 'Bangladesh clinic directory' },
+      { url: '/managemed/pricing-section.png', description: 'Clinic pricing plans' },
+    ],
+    bn: {
+      niche: 'হেলথকেয়ার SaaS (চলমান)',
+      period: 'চলমান',
+      impact: 'অ্যাপয়েন্টমেন্ট ও ক্লিনিক ডিরেক্টরিসহ চলমান হেলথকেয়ার প্রোটোটাইপ।',
+      description:
+        'রোগী ও ক্লিনিকের মধ্যে সংযোগ তৈরির জন্য নির্মিত একটি চলমান হেলথকেয়ার ওয়েব অ্যাপ — অ্যাপয়েন্টমেন্ট বুকিং ও বাংলাদেশের ক্লিনিক ডিরেক্টরি।',
+      role: 'Next.js ফ্রন্টএন্ড, ক্লিনিক ডিরেক্টরি এবং shadcn/ui কম্পোনেন্ট সিস্টেম তৈরি করছি।',
+      highlights: [
+        'বাংলাদেশের ক্লিনিক ও হাসপাতালের ডিরেক্টরি',
+        'অ্যাপয়েন্টমেন্ট শিডিউলিং ও ডেমো বুকিং',
+        'TypeScript ও shadcn/ui ভিত্তিক অ্যাক্সেসিবল ইন্টারফেস',
+      ],
+    },
   },
 ];

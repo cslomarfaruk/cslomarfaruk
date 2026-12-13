@@ -7,12 +7,12 @@
     "cta_portfolio": "কাজগুলো দেখুন",
     "cta_cv": "রিজিউমি / সিভি",
     "status": "কাজের জন্য উন্মুক্ত",
-    "metric_projects": "১৫+",
-    "metric_projects_label": "সম্পন্ন প্রজেক্ট",
-    "metric_experience": "৩+",
-    "metric_experience_label": "বছরের অভিজ্ঞতা",
-    "metric_clients": "৯৯.৯%",
-    "metric_clients_label": "লাইভ আপটাইম"
+    "metric_projects": "৩+",
+    "metric_projects_label": "বছরের স্বতন্ত্র অভিজ্ঞতা",
+    "metric_experience": "২০২৪ থেকে",
+    "metric_experience_label": "SEC ভর্তি সিস্টেম লাইভ",
+    "metric_clients": "ফুল-স্ট্যাক + ডেভঅপস",
+    "metric_clients_label": "এন্ড-টু-এন্ড ডেলিভারি"
   },
   "services": {
     "tagline": "কাজের ক্ষেত্র",

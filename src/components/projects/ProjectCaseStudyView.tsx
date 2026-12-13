@@ -50,7 +50,7 @@ export default function ProjectCaseStudyView({ project }: { project: Project }) 
                 rel="noopener noreferrer"
                 className="btn-primary text-xs py-1.5 px-3"
               >
-                <span>Live Site</span>
+                <span>{language === 'bn' ? 'লাইভ সাইট' : 'Live Site'}</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             )}
@@ -62,9 +62,13 @@ export default function ProjectCaseStudyView({ project }: { project: Project }) 
       <section className="pt-12 pb-8 sm:pt-16 sm:pb-10 px-4 sm:px-6">
         <div className="max-w-5xl mx-auto">
           <div className="flex flex-wrap items-center gap-2 mb-3 text-xs font-mono">
-            <span className="text-accent">{project.niche}</span>
+            <span className="text-accent">
+              {language === 'bn' && project.bn ? project.bn.niche : project.niche}
+            </span>
             <span className="text-text-muted">&middot;</span>
-            <span className="text-text-muted">{project.period}</span>
+            <span className="text-text-muted">
+              {language === 'bn' && project.bn ? project.bn.period : project.period}
+            </span>
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-bold tracking-tight text-text-primary leading-tight mb-4">
@@ -72,7 +76,7 @@ export default function ProjectCaseStudyView({ project }: { project: Project }) 
           </h1>
 
           <p className="text-base sm:text-lg text-text-secondary max-w-3xl leading-relaxed mb-6">
-            {project.description}
+            {language === 'bn' && project.bn ? project.bn.description : project.description}
           </p>
 
           <div className="flex flex-wrap gap-1.5">
@@ -104,9 +108,11 @@ export default function ProjectCaseStudyView({ project }: { project: Project }) 
           <div className="md:col-span-5 space-y-5">
             <div>
               <h2 className="text-xs font-mono uppercase tracking-wider text-text-muted mb-2">
-                My Role
+                {language === 'bn' ? 'আমার ভূমিকা' : 'My Role'}
               </h2>
-              <p className="text-sm text-text-secondary leading-relaxed">{project.role}</p>
+              <p className="text-sm text-text-secondary leading-relaxed">
+                {language === 'bn' && project.bn ? project.bn.role : project.role}
+              </p>
             </div>
 
             {project.team_members && project.team_members.length > 0 && (
@@ -135,10 +141,10 @@ export default function ProjectCaseStudyView({ project }: { project: Project }) 
 
           <div className="md:col-span-7">
             <h2 className="text-xs font-mono uppercase tracking-wider text-text-muted mb-3">
-              Key Highlights
+              {language === 'bn' ? 'মূল বৈশিষ্ট্য' : 'Key Highlights'}
             </h2>
             <ul className="space-y-2.5 text-sm text-text-secondary">
-              {project.highlights.map((item) => (
+              {(language === 'bn' && project.bn ? project.bn.highlights : project.highlights).map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
                   <span className="size-1.5 rounded-full bg-accent mt-2 shrink-0" />
                   <span>{item}</span>
@@ -153,7 +159,7 @@ export default function ProjectCaseStudyView({ project }: { project: Project }) 
       {project.gallery.length > 0 && (
         <section className="px-4 sm:px-6 py-10 max-w-5xl mx-auto border-t border-border">
           <h2 className="text-xs font-mono uppercase tracking-wider text-text-muted mb-6">
-            Screenshots
+            {language === 'bn' ? 'স্ক্রিনশট' : 'Screenshots'}
           </h2>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -183,13 +189,13 @@ export default function ProjectCaseStudyView({ project }: { project: Project }) 
           className="text-text-secondary hover:text-text-primary transition-colors inline-flex items-center gap-1.5"
         >
           <ArrowLeft className="w-4 h-4" />
-          <span>All Projects</span>
+          <span>{language === 'bn' ? 'সব প্রজেক্ট' : 'All Projects'}</span>
         </Link>
         <Link
           href="/#contact"
           className="font-medium text-accent hover:underline"
         >
-          Get in touch &rarr;
+          {language === 'bn' ? 'যোগাযোগ করুন' : 'Get in touch'} &rarr;
         </Link>
       </section>
     </main>

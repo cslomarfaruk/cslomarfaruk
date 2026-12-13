@@ -141,14 +141,14 @@ export default function Contact() {
           <div className="flex flex-col gap-3 text-sm text-text-secondary">
             <div className="flex items-center gap-2.5">
               <Mail className="w-4 h-4 text-text-muted shrink-0" />
-              <a href="mailto:omar@devcsl.tech" className="hover:text-text-primary transition-colors">
-                omar@devcsl.tech
+              <a href="mailto:cslomarfaruk@gmail.com" className="hover:text-text-primary transition-colors">
+                cslomarfaruk@gmail.com
               </a>
             </div>
             <div className="flex items-center gap-2.5">
               <Phone className="w-4 h-4 text-text-muted shrink-0" />
               <a href="tel:+8801839467728" className="hover:text-text-primary transition-colors">
-                +880 1839 467728
+                +880 1839-467728
               </a>
             </div>
           </div>
@@ -202,11 +202,11 @@ export default function Contact() {
                         onChange={handleChange}
                         className="w-full rounded-md border border-border bg-surface-subtle px-3.5 py-2 text-sm text-text-primary focus:outline-none focus:border-text-primary transition-colors appearance-none cursor-pointer pr-9"
                       >
-                        <option value="Business">Business / Founder</option>
-                        <option value="Student">Student (Academic / Thesis)</option>
-                        <option value="Startup">Startup Team</option>
-                        <option value="Agency">Agency / Partner</option>
-                        <option value="Others">Other</option>
+                        <option value="Business">{language === 'bn' ? 'ব্যবসা / ফাউন্ডার' : 'Business / Founder'}</option>
+                        <option value="Student">{language === 'bn' ? 'শিক্ষার্থী (একাডেমিক / থিসিস)' : 'Student (Academic / Thesis)'}</option>
+                        <option value="Startup">{language === 'bn' ? 'স্টার্টআপ টিম' : 'Startup Team'}</option>
+                        <option value="Agency">{language === 'bn' ? 'এজেন্সি / পার্টনার' : 'Agency / Partner'}</option>
+                        <option value="Others">{language === 'bn' ? 'অন্যান্য' : 'Other'}</option>
                       </select>
                       <ChevronDown className="w-4 h-4 text-text-muted absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
                     </div>
@@ -223,7 +223,7 @@ export default function Contact() {
                         onChange={handleChange}
                         className="w-full rounded-md border border-border bg-surface-subtle px-3.5 py-2 text-sm text-text-primary focus:outline-none focus:border-text-primary transition-colors appearance-none cursor-pointer pr-9"
                       >
-                        <option value="Student">Student Discount Tier</option>
+                        <option value="Student">{language === 'bn' ? 'স্টুডেন্ট ডিসকাউন্ট' : 'Student Discount Tier'}</option>
                         <option value="$500 - $2,000">$500 - $2,000</option>
                         <option value="$2,000 - $5,000">$2,000 - $5,000</option>
                         <option value="$5,000 - $10,000">$5,000 - $10,000</option>

@@ -7,12 +7,12 @@
     "cta_portfolio": "See My Work",
     "cta_cv": "Resume / CV",
     "status": "Available for work",
-    "metric_projects": "15+",
-    "metric_projects_label": "Projects shipped",
-    "metric_experience": "3+",
-    "metric_experience_label": "Years building",
-    "metric_clients": "99.9%",
-    "metric_clients_label": "Live uptime"
+    "metric_projects": "3+",
+    "metric_projects_label": "Years solo / independent",
+    "metric_experience": "Since 2024",
+    "metric_experience_label": "SEC admission system live",
+    "metric_clients": "Full-Stack + DevOps",
+    "metric_clients_label": "End-to-end delivery"
   },
   "services": {
     "tagline": "What I Do",
