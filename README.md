@@ -1,42 +1,56 @@
+<div align="center">
+
 # Omar Faruk
 
-**Full-Stack Developer** &middot; Sylhet, Bangladesh  
-B.Sc. in Computer Science & Engineering, Sylhet Engineering College (SUST-affiliated) &middot; CGPA 3.75 / 4.00
+**Full-Stack Developer & Linux Infrastructure Engineer**  
+Sylhet, Bangladesh &middot; B.Sc. in CSE (Distinction, 3.75 / 4.00)
 
-**[devcsl.tech](https://devcsl.tech)** &middot; **[LinkedIn](https://www.linkedin.com/in/csl-omarfaruk/)** &middot; **[Email](mailto:omar@devcsl.tech)** &middot; **[WhatsApp](https://wa.me/8801839467728)**
+[![Portfolio](https://img.shields.io/badge/Portfolio-devcsl.tech-0F766E?style=for-the-badge)](https://devcsl.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-csl--omarfaruk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/csl-omarfaruk/)
+[![Email](https://img.shields.io/badge/Email-omar%40devcsl.tech-0F766E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omar@devcsl.tech)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B880_1839_467728-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801839467728)
 
----
-
-### About
-
-I build fast, reliable websites, web apps, and backend systems. Over the past 3+ years, I have worked on university admission portals, real-time apps, computer vision tools, and my final-year blockchain thesis (accepted at ICCIT 2026).
-
-I like keeping things simple and practical — clean interfaces, solid APIs, and deployments that stay online when traffic spikes.
+</div>
 
 ---
 
-### Selected Work
+### What I Build
 
-- **[Impex Eco Tech](https://www.impexecotech.com/)** — Official bilingual (`EN` / `বাংলা`) product catalog across 8 industrial sectors for Impex Eco Tech Limited, plus custom ERP software currently in active development. ([Case Study](https://devcsl.tech/projects/impex-eco-tech))
-- **[SEC Admission Portal](https://admission.sec.ac.bd/)** — Full undergraduate admission system for Sylhet Engineering College, running across 2 admission cycles with zero downtime. Handles onboarding, OTP verification, SSLCommerz payments, seat plans, and admin workflows. ([Case Study](https://devcsl.tech/projects/sec-admission-portal) &middot; [GitHub](https://github.com/cslomarfaruk/admission.sec.ac.bd))
-- **[CertiChain](https://c.devcsl.tech)** — Final-year thesis project accepted at **ICCIT 2026**. Issues and verifies academic certificates on-chain using zero-knowledge proofs and face recognition so private student data stays protected. ([Case Study](https://devcsl.tech/projects/certichain) &middot; [Paper](https://devcsl.tech/certichain/ICCIT_Paper.pdf))
-- **[Detect Vehicle AI](https://vehicle.devcsl.tech)** — Real-time vehicle detection across live camera streams, uploaded images, and videos built with FastAPI, YOLOv8 (ONNX), WebSockets, and Next.js. ([Case Study](https://devcsl.tech/projects/detect-vehicle-ai) &middot; [GitHub](https://github.com/cslomarfaruk/detect-vehicle-ai))
-- **[Hive](https://hive.devcsl.tech/)** — Real-time social web app with live feeds, friend requests, group chat, and built-in multiplayer Connect 4 and 9x9 Ultimate Tic-Tac-Toe. Built with React, TypeScript, and Firebase. ([Case Study](https://devcsl.tech/projects/hive-social-media) &middot; [GitHub](https://github.com/cslomarfaruk/hive))
-- **[ManageMed V2](https://managemed.vercel.app/)** — Healthcare platform and clinic directory built with Next.js, TypeScript, Tailwind CSS, and shadcn/ui. ([Case Study](https://devcsl.tech/projects/managemed-v2) &middot; [GitHub](https://github.com/cslomarfaruk/medicare-bd))
+I build software that has to work when it actually matters — university admission portals under national deadline traffic, custom business ERPs, real-time web apps, and computer vision pipelines.
+
+I like owning the full stack: designing clean interfaces, writing reliable APIs, modeling relational databases, and running the production Linux servers (**Hostinger KVM 4**, **DigitalOcean**) that keep everything online.
 
 ---
 
-### Stack
+### Highlighted Projects
 
-- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, Framer Motion, shadcn/ui
-- **Backend & Data:** Node.js, FastAPI (Python), Django REST, MySQL, PostgreSQL, Prisma, Firebase
-- **Cloud & Security:** Linux VPS (Hostinger KVM 4, DigitalOcean — 2+ yrs), Docker, Vercel, Cloudflare (WAF & Turnstile), GitHub Actions
+| Project | What It Does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **SEC Admission Portal** | Ran undergraduate admissions for Sylhet Engineering College across **2 cycles with zero downtime** — OTP auth, SSLCommerz payments, seat plans, and RBAC admin tools. | `Next.js` `MySQL` `Prisma` `Docker` `Cloudflare` | [Live](https://admission.sec.ac.bd/) &middot; [Case Study](https://devcsl.tech/projects/sec-admission-portal) &middot; [Code](https://github.com/cslomarfaruk/admission.sec.ac.bd) |
+| **Impex Eco Tech** | Live bilingual (`EN` / `বাংলা`) industrial catalog across 8 sectors, with **custom ERP software** currently in active development. | `Next.js` `TypeScript` `Tailwind` `ERP` `Linux VPS` | [Live](https://www.impexecotech.com) &middot; [Case Study](https://devcsl.tech/projects/impex-eco-tech) |
+| **CertiChain** | Final-year thesis accepted at **ICCIT 2026** — verifies academic certificates on-chain using zero-knowledge proofs and face recognition. | `Next.js` `Blockchain` `ZK-Proofs` `Face Recognition` | [Live](https://c.devcsl.tech) &middot; [Case Study](https://devcsl.tech/projects/certichain) &middot; [Paper](https://devcsl.tech/certichain/ICCIT_Paper.pdf) |
+| **Detect Vehicle AI** | Real-time vehicle detection and speed estimation across live camera streams, photos, and videos over WebSockets. | `FastAPI` `YOLOv8` `ONNX` `Next.js` `WebSockets` | [Live](https://vehicle.devcsl.tech) &middot; [Case Study](https://devcsl.tech/projects/detect-vehicle-ai) &middot; [Code](https://github.com/cslomarfaruk/detect-vehicle-ai) |
+| **Hive** | Real-time social app with live feeds, friend graphs, group chat, and multiplayer Connect 4 & 9x9 Ultimate Tic-Tac-Toe. | `React` `TypeScript` `Firebase` `Tailwind` | [Live](https://hive.devcsl.tech/) &middot; [Case Study](https://devcsl.tech/projects/hive-social-media) &middot; [Code](https://github.com/cslomarfaruk/hive) |
+| **ManageMed V2** | Healthcare platform and Bangladesh clinic directory built with a clean, accessible mobile-first UI. | `Next.js` `TypeScript` `shadcn/ui` `Motion` | [Live](https://managemed.vercel.app/) &middot; [Case Study](https://devcsl.tech/projects/managemed-v2) &middot; [Code](https://github.com/cslomarfaruk/medicare-bd) |
 
 ---
 
-### Connect
+### Core Stack
 
-- Portfolio: [devcsl.tech](https://devcsl.tech)
-- Email: [omar@devcsl.tech](mailto:omar@devcsl.tech)
-- LinkedIn: [linkedin.com/in/csl-omarfaruk](https://www.linkedin.com/in/csl-omarfaruk/)
-- WhatsApp: [+880 1839 467728](https://wa.me/8801839467728)
+<p>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,nodejs,python,fastapi,tailwind,mysql,postgres,prisma,firebase,docker,linux,cloudflare,vercel,git" alt="Tech Stack" />
+  </a>
+</p>
+
+- **Frontend:** Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, Motion
+- **Backend & AI:** Node.js, FastAPI (Python), YOLOv8 / ONNX, WebSockets, REST & Webhooks
+- **Databases:** MySQL, PostgreSQL, Prisma ORM, Firebase
+- **Infrastructure:** 2+ years managing Linux VPS servers (**Hostinger KVM 4**, **DigitalOcean**), Docker, Vercel, Cloudflare (WAF & Turnstile)
+
+---
+
+### Right Now
+
+- Building custom **ERP software** for [Impex Eco Tech Limited](https://www.impexecotech.com)
+- Open to **Full-Stack / DevOps roles** and select product builds — [let's talk](mailto:omar@devcsl.tech)
