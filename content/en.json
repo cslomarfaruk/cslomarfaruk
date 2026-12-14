@@ -2,7 +2,7 @@
   "hero": {
     "headline_pt1": "I build fast, reliable",
     "headline_pt2": "websites & web apps.",
-    "subheadline": "Hi, I'm Omar Faruk. I design and build web apps, backend APIs, and cloud deployments using Next.js, React, TypeScript, and Python.",
+    "subheadline": "Hi, I'm Omar Faruk. I design and build web apps, backend APIs, and cloud deployments using Next.js, React, and TypeScript.",
     "cta_discuss": "Get in Touch",
     "cta_portfolio": "See My Work",
     "cta_cv": "Resume / CV",
@@ -28,7 +28,7 @@
     "s3_desc": "Custom dashboards with user roles, PDF/Excel exports, and payment gateway integrations.",
     "s3_impact": "Simple data control",
     "s4_title": "VPS, Hosting & Automation",
-    "s4_desc": "2+ years managing Linux VPS servers (Hostinger KVM, DigitalOcean), Docker, Vercel, Cloudflare security, and workflow automation.",
+    "s4_desc": "Linux VPS, Docker and Cloudflare work on live systems, plus Vercel hosting and workflow automation.",
     "s4_impact": "Reliable hosting setup"
   },
   "mentorship": {

@@ -2,7 +2,7 @@
   "hero": {
     "headline_pt1": "দ্রুত ও নির্ভরযোগ্য",
     "headline_pt2": "ওয়েবসাইট ও অ্যাপ বানাই।",
-    "subheadline": "হাই, আমি ওমর ফারুক। Next.js, React, TypeScript এবং Python ব্যবহার করে আমি ওয়েব অ্যাপ, ব্যাকএন্ড API এবং ক্লাউড ডিপ্লয়মেন্ট তৈরি করি।",
+    "subheadline": "হাই, আমি ওমর ফারুক। Next.js, React এবং TypeScript ব্যবহার করে আমি ওয়েব অ্যাপ, ব্যাকএন্ড API এবং ক্লাউড ডিপ্লয়মেন্ট তৈরি করি।",
     "cta_discuss": "যোগাযোগ করুন",
     "cta_portfolio": "কাজগুলো দেখুন",
     "cta_cv": "রিজিউমি / সিভি",
@@ -28,7 +28,7 @@
     "s3_desc": "ইউজার রোল, PDF/Excel এক্সপোর্ট এবং পেমেন্ট গেটওয়েসহ কাস্টম কন্ট্রোল ড্যাশবোর্ড।",
     "s3_impact": "সহজ ডাটা নিয়ন্ত্রণ",
     "s4_title": "VPS, হোস্টিং ও অটোমেশন",
-    "s4_desc": "Hostinger KVM ও DigitalOcean Linux VPS সার্ভার ম্যানেজমেন্ট (২+ বছর), Docker, Vercel, Cloudflare সুরক্ষা এবং অটোমেশন।",
+    "s4_desc": "লাইভ সিস্টেমে Linux VPS, Docker এবং Cloudflare-এর কাজ, সাথে Vercel হোস্টিং ও অটোমেশন।",
     "s4_impact": "নির্ভরযোগ্য হোস্টিং সেটআপ"
   },
   "mentorship": {
