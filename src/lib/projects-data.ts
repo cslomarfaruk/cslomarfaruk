@@ -43,7 +43,9 @@ export const PROJECTS: Project[] = [
       { url: '/impex-management-system/manufacturing.png', description: 'Production Batches & Floor Control' },
       { url: '/impex-management-system/purchasing.png', description: 'Purchases & Warehouse Receipts' },
       { url: '/impex-management-system/sales.png', description: 'Sales & Invoices' },
-    ] }, { slug: 'sec-admission-portal',
+    ]
+  }, {
+    slug: 'sec-admission-portal',
     title: 'SEC Admission Portal',
     niche: 'University Admission System',
     impact: 'Live in production since 2024 for Sylhet Engineering College.',
@@ -98,10 +100,10 @@ export const PROJECTS: Project[] = [
     highlights: [
       'Bilingual English and Bengali product catalog across 8 sectors',
       'Product detail pages with image galleries and WhatsApp/quote flows',
-    
+
       'Hosted and managed on Linux VPS',
     ],
-    
+
     tags: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Bilingual', 'Catalog'], links: { live: 'https://www.impexecotech.com', github: '#' },
     image: '/impexecotech.com/hero_section.png',
     gallery: [
@@ -125,7 +127,7 @@ export const PROJECTS: Project[] = [
     },
   },
   {
-    slug: 'dna-health-cold-chain', title: 'DNA Health Cold Chain', niche: 'Hospital Pharmacy System', impact: 'Cold chain medicine dispatch with safety checks before sending.', period: 'Case Study', description: 'Hospital pharmacy cold chain dispatch. A nurse asks for medicine. The pharmacist checks the order. If patient, medicine, dose, strength and route match, the pharmacist can send it. If anything does not match, dispatch is blocked.', role: 'I built the full system alone. Frontend, backend, database and deployment.', highlights: ['Checks floor request, FHIR prescription and HL7 order together', 'RxNorm medicine and dose check', 'Only pharmacist can dispatch', 'Audit record after dispatch', 'Nurse alerts have no patient private data'], tags: ['React', 'TypeScript', 'PostgreSQL', 'Docker', 'FHIR'], links: { live: 'https://github.com/cslomarfaruk/dna-health-coldchain', github: 'https://github.com/cslomarfaruk/dna-health-coldchain' }, image: '/logo.png', gallery: [] }, { slug: 'greenway-academy',
+    slug: 'greenway-academy',
     title: 'Greenway Academy',
     niche: 'Education Platform',
     impact: 'Live education platform with Qualifi UK diploma pathways and online student applications.',
@@ -320,6 +322,9 @@ export const PROJECTS: Project[] = [
     },
   },
   {
+    slug: 'dna-health-cold-chain', title: 'DNA Health Cold Chain', niche: 'Hospital Pharmacy System', impact: 'Cold chain medicine dispatch with safety checks before sending.', period: 'Case Study', description: 'Hospital pharmacy cold chain dispatch. A nurse asks for medicine. The pharmacist checks the order. If patient, medicine, dose, strength and route match, the pharmacist can send it. If anything does not match, dispatch is blocked.', role: 'I built the full system alone. Frontend, backend, database and deployment.', highlights: ['Checks floor request, FHIR prescription and HL7 order together', 'RxNorm medicine and dose check', 'Only pharmacist can dispatch', 'Audit record after dispatch', 'Nurse alerts have no patient private data'], tags: ['React', 'TypeScript', 'PostgreSQL', 'Docker', 'FHIR'], links: { live: 'https://github.com/cslomarfaruk/dna-health-coldchain', github: 'https://github.com/cslomarfaruk/dna-health-coldchain' }, image: '/logo.png', gallery: []
+  },
+  {
     slug: 'managemed-v2',
     title: 'ManageMed V2',
     niche: 'Healthcare SaaS (Prototype)',
@@ -359,4 +364,4 @@ export const PROJECTS: Project[] = [
     },
   },
 ];
-  
+
