@@ -37,7 +37,7 @@ export default function Turnstile({
   onExpire,
   onError,
   siteKey = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ||
-    (process.env.NODE_ENV !== 'production' ? '1x00000000000000000000AA' : ''),
+  (process.env.NODE_ENV !== 'production' ? '1x00000000000000000000AA' : ''),
 }: TurnstileProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const widgetIdRef = useRef<string | null>(null);
@@ -142,16 +142,6 @@ export default function Turnstile({
         className="w-full min-h-[65px] rounded-xl overflow-hidden flex items-center justify-center bg-surface-subtle border border-border"
       />
       <div className="flex items-center justify-between px-1 text-[11px] text-text-muted">
-        <div className="flex items-center gap-1.5">
-          <ShieldCheck className="w-3.5 h-3.5 text-accent" />
-          <span>Cloudflare Turnstile Protected</span>
-        </div>
-        {isVerified && (
-          <div className="flex items-center gap-1 text-accent font-semibold">
-            <CheckCircle2 className="w-3.5 h-3.5" />
-            <span>Verified Human</span>
-          </div>
-        )}
       </div>
     </div>
   );
