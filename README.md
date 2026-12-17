@@ -9,8 +9,8 @@ I have 3+ years of experience. I work solo on most projects. I do the frontend, 
 ## My work
 
 - **Impex Eco Tech Management System.** Big system to run the company. Purchasing, inventory, manufacturing, sales, accounting, employees and payroll. It has 9 roles with access control by module. Admin can edit permissions, see audit logs and approve high value orders. Next.js, TypeScript, Docker. [Demo](https://ecotechmanagement-gamma.vercel.app) (demo credentials available on request) | [Case study](https://github.com/cslomarfaruk/impex-ecotech-case-study)
-- **SEC Admission Portal.** Admission system for Sylhet Engineering College. Students can apply, pay, download admit cards and check seat plans. Next.js, MySQL, Docker. Live demo currently offline | [Case study](https://github.com/cslomarfaruk/sec-admission)
-- **Hive.** Social app with feed, chat and games. React, TypeScript, Firebase. Live demo currently offline | [Code](https://github.com/cslomarfaruk/hive-network)
+- **SEC Admission Portal.** Admission system for Sylhet Engineering College. Students can apply, pay, download admit cards and check seat plans. Next.js, MySQL, Docker. [Live](https://hive.devcsl.tech) | [Sample-data demo](https://demo-sec-admission.vercel.app/) (sample data, not the main live site) | [Case study](https://github.com/cslomarfaruk/sec-admission)
+- **Hive.** Social app with feed, chat and games. React, TypeScript, Firebase. [Live](https://hive.devcsl.tech) | [Code](https://github.com/cslomarfaruk/hive-network)
 - **ManageMed.** Clinic directory and healthcare site for Bangladesh. Next.js, TypeScript. [Code](https://github.com/cslomarfaruk/medicare-bd)
 - **DNA Health.** Hospital pharmacy cold chain dispatch. Orders and delivery tracking. React, TypeScript, PostgreSQL, Docker. [Code](https://github.com/cslomarfaruk/dna-health-coldchain)
 - **Greenway Academy.** I am building a new website for this academy. Their current site is still live. Next.js, TypeScript. [Live](https://greenway-academy.com) | [Case study](https://github.com/cslomarfaruk/greenway-academy-case-study)
