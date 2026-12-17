@@ -49,7 +49,7 @@ export const PROJECTS: Project[] = [
     title: 'SEC Admission Portal',
     niche: 'University Admission System',
     impact: 'Live in production since 2024 for Sylhet Engineering College.',
-    period: '2024 · Demo currently offline',
+    period: '2024 · Sample-data demo',
     description:
       'Undergraduate admission platform for Sylhet Engineering College handling applications, OTP verification, SSLCommerz payments, admit cards, and exam seat planning.',
     role: 'Designed the UI in Figma and built the full Next.js, MySQL/Prisma, and Docker CI/CD stack. Managed security and production uptime since 2024.',
@@ -61,7 +61,7 @@ export const PROJECTS: Project[] = [
     ],
     tags: ['Next.js', 'TypeScript', 'MySQL', 'Prisma', 'SSLCommerz', 'Docker'],
     links: {
-      live: '#',
+      live: 'https://demo-sec-admission.vercel.app/',
       github: '#',
     },
     image: '/admission.sec.ac.bd/LandingPage.png',
@@ -181,7 +181,7 @@ export const PROJECTS: Project[] = [
       'Built-in multiplayer Connect 4 and 9x9 Ultimate Tic-Tac-Toe',
     ],
     tags: ['React', 'TypeScript', 'Firebase', 'Tailwind CSS'],
-    links: { live: '#', github: '#' },
+    links: { live: 'https://hive.devcsl.tech', github: '#' },
     image: '/hive/homepage-hive-with-all-the-public-post-and-all-menue-just-like-facebook.png',
     gallery: [
       { url: '/hive/hive-home.png', description: 'Main social feed' },
