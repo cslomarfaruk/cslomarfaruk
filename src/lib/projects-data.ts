@@ -32,7 +32,7 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    slug: 'impex-management-system', title: 'Impex Eco Tech Management System', niche: 'Company Management System', impact: 'One system for purchasing, stock, factory, sales, accounts and staff.', period: 'Client Project', description: 'I built a management system for Impex Eco Tech. It is a big system. Purchasing, inventory, manufacturing, sales, accounting, employees and payroll are all in one place. Many people use it, so it has roles and access control. There are 9 roles. Each role has its own permissions by module. Admin can edit permissions, see audit logs and active sessions, and approve high value orders. Demo: https://ecotechmanagement-gamma.vercel.app User: admin Password: admin123', role: 'I built the full system alone. Frontend, backend, database and deployment.', highlights: ['Purchasing, inventory, manufacturing, sales, accounting and payroll in one system', '9 roles with access control by module', 'Approvals, audit logs and active session control', 'Live demo available; credentials on request'], tags: ['Next.js', 'TypeScript', 'ERP', 'RBAC', 'Docker'], links: { live: 'https://ecotechmanagement-gamma.vercel.app', github: 'https://github.com/cslomarfaruk/impex-ecotech-case-study' },
+    slug: 'impex-management-system', title: 'Impex Eco Tech Management System', niche: 'Company Management System', impact: 'One system for purchasing, stock, factory, sales, accounts and staff.', period: 'Client Project', description: 'I built a management system for Impex Eco Tech. It is a big system. Purchasing, inventory, manufacturing, sales, accounting, employees and payroll are all in one place. Many people use it, so it has roles and access control. There are 9 roles. Each role has its own permissions by module. Admin can edit permissions, see audit logs and active sessions, and approve high value orders. Demo: https://ecotechmanagement-gamma.vercel.app Demo credentials are available on request.', role: 'I built the full system alone. Frontend, backend, database and deployment.', highlights: ['Purchasing, inventory, manufacturing, sales, accounting and payroll in one system', '9 roles with access control by module', 'Approvals, audit logs and active session control', 'Live demo available; credentials on request'], tags: ['Next.js', 'TypeScript', 'ERP', 'RBAC', 'Docker'], links: { live: 'https://ecotechmanagement-gamma.vercel.app', github: 'https://github.com/cslomarfaruk/impex-ecotech-case-study' },
     image: '/impex-management-system/dashboard.png',
     gallery: [
       { url: '/impex-management-system/dashboard.png', description: 'Executive Dashboard' },
@@ -61,7 +61,7 @@ export const PROJECTS: Project[] = [
     ],
     tags: ['Next.js', 'TypeScript', 'MySQL', 'Prisma', 'SSLCommerz', 'Docker'],
     links: {
-      live: '#/',
+      live: '#',
       github: '#',
     },
     image: '/admission.sec.ac.bd/LandingPage.png',
@@ -181,7 +181,7 @@ export const PROJECTS: Project[] = [
       'Built-in multiplayer Connect 4 and 9x9 Ultimate Tic-Tac-Toe',
     ],
     tags: ['React', 'TypeScript', 'Firebase', 'Tailwind CSS'],
-    links: { live: '#/', github: '#' },
+    links: { live: '#', github: '#' },
     image: '/hive/homepage-hive-with-all-the-public-post-and-all-menue-just-like-facebook.png',
     gallery: [
       { url: '/hive/hive-home.png', description: 'Main social feed' },
